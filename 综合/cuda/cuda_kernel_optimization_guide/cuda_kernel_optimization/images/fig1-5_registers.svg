@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="360" fill="#ffffff"/>
+<text x="40" y="46" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个线程的寄存器用量决定一个 SM 能驻留多少个 warp</text>
+<text x="326" y="106" font-size="16" font-weight="normal" text-anchor="end" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每线程 32 个寄存器</text>
+<rect x="350" y="76" width="740" height="44" rx="6" fill="#eef0f3" stroke="#eef0f3" stroke-width="0"/>
+<rect x="350" y="76" width="740.0" height="44" rx="6" fill="#e1eaff" stroke="#3370ff" stroke-width="1.5"/>
+<text x="1104.0" y="106" font-size="16" font-weight="600" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">64 个 warp</text>
+<text x="326" y="168" font-size="16" font-weight="normal" text-anchor="end" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每线程 64 个寄存器</text>
+<rect x="350" y="138" width="740" height="44" rx="6" fill="#eef0f3" stroke="#eef0f3" stroke-width="0"/>
+<rect x="350" y="138" width="370.0" height="44" rx="6" fill="#e1eaff" stroke="#3370ff" stroke-width="1.5"/>
+<text x="734.0" y="168" font-size="16" font-weight="600" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 个 warp</text>
+<text x="326" y="230" font-size="16" font-weight="normal" text-anchor="end" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每线程 128 个寄存器</text>
+<rect x="350" y="200" width="740" height="44" rx="6" fill="#eef0f3" stroke="#eef0f3" stroke-width="0"/>
+<rect x="350" y="200" width="185.0" height="44" rx="6" fill="#e1eaff" stroke="#3370ff" stroke-width="1.5"/>
+<text x="549.0" y="230" font-size="16" font-weight="600" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">16 个 warp</text>
+<text x="326" y="292" font-size="16" font-weight="600" text-anchor="end" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每线程 255 个寄存器</text>
+<rect x="350" y="262" width="740" height="44" rx="6" fill="#eef0f3" stroke="#eef0f3" stroke-width="0"/>
+<rect x="350" y="262" width="92.5" height="44" rx="6" fill="#fff1dc" stroke="#f29600" stroke-width="1.5"/>
+<text x="456.5" y="292" font-size="16" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">8 个 warp</text>
+<text x="40" y="336" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个 SM 的寄存器总数固定（64K 个 32 位寄存器）：驻留 warp 数 = 65536 ÷ (32 × 每线程寄存器数)，上限 64。</text>
+<text x="550" y="292" font-size="15" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">← v8 就是这种情况（254 个）</text>
+</svg>

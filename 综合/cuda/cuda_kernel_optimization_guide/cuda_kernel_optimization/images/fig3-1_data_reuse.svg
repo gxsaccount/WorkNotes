@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="450" fill="#ffffff"/>
+<text x="40" y="42" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个线程负责 C 的一个元素（v0 / v1）</text>
+<rect x="70" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="92" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="114" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="136" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="70" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="92" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="114" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="136" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="70" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="92" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="114" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="136" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="70" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="92" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="114" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="136" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="70" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="92" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="114" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="136" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="70" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="92" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="114" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="136" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="200" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="222" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="244" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="266" y="250" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="288" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="310" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="200" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="222" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="244" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="266" y="272" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="288" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="310" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="200" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="222" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="244" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="266" y="294" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="288" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="310" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="200" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="222" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="244" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="266" y="316" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="288" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="310" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="420" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="442" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="464" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="486" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="508" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="530" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="420" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="442" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="464" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="486" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="508" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="530" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="420" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="442" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="464" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="486" y="128" width="22" height="22" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="508" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="530" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="420" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="442" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="464" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="486" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="508" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="530" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="420" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="442" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="464" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="486" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="508" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="530" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="420" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="442" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="464" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="486" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="508" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="530" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<text x="44" y="156" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">A</text>
+<text x="44" y="178" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">M×K</text>
+<text x="162" y="282" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">B</text>
+<text x="158" y="302" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">K×N</text>
+<text x="486" y="72" font-size="20" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">C　M×N</text>
+<text x="164" y="158" font-size="24" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×</text>
+<text x="360" y="158" font-size="24" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">=</text>
+<line x1="162" y1="139.0" x2="416" y2="139.0" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<line x1="277.0" y1="246" x2="491.0" y2="220" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<text x="40" y="386" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 A 的一行和 B 的一列，各 K 个数，做 K 次乘加</text>
+<text x="40" y="413" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个数读进来只用一次：算术强度 0.25 FLOP / Byte</text>
+<text x="660" y="42" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">一组线程负责 C 的 BM × BN 子块（v2 起）</text>
+<rect x="690" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="712" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="734" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="756" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="690" y="106" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="712" y="106" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="734" y="106" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="756" y="106" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="690" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="712" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="734" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="756" y="128" width="22" height="22" fill="#fff1dc" stroke="#d5d9de" stroke-width="1"/>
+<rect x="690" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="712" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="734" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="756" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="690" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="712" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="734" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="756" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="690" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="712" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="734" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="756" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="820" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="842" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="864" y="250" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="886" y="250" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="908" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="930" y="250" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="820" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="842" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="864" y="272" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="886" y="272" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="908" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="930" y="272" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="820" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="842" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="864" y="294" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="886" y="294" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="908" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="930" y="294" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="820" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="842" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="864" y="316" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="886" y="316" width="22" height="22" fill="#e4f5e6" stroke="#d5d9de" stroke-width="1"/>
+<rect x="908" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="930" y="316" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1040" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1062" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1084" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1106" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1128" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1150" y="84" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1040" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1062" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1084" y="106" width="22" height="22" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1106" y="106" width="22" height="22" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1128" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1150" y="106" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1040" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1062" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1084" y="128" width="22" height="22" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1106" y="128" width="22" height="22" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1128" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1150" y="128" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1040" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1062" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1084" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1106" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1128" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1150" y="150" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1040" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1062" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1084" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1106" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1128" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1150" y="172" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1040" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1062" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1084" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1106" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1128" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="1150" y="194" width="22" height="22" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<text x="664" y="156" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">A</text>
+<text x="664" y="178" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">M×K</text>
+<text x="782" y="282" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">B</text>
+<text x="778" y="302" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">K×N</text>
+<text x="1106" y="72" font-size="20" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">C　M×N</text>
+<text x="784" y="158" font-size="24" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×</text>
+<text x="980" y="158" font-size="24" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">=</text>
+<line x1="782" y1="117.0" x2="1036" y2="117.0" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<line x1="875.0" y1="246" x2="1089.0" y2="220" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<text x="660" y="386" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 A 的 BM 行和 B 的 BN 列，做 BM · BN · K 次乘加</text>
+<text x="660" y="413" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">A 的每个数被 BN 个线程共用，B 的每个数被 BM 个线程共用</text>
+<text x="660" y="440" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">算术强度 BM · BN / (BM + BN)，128 × 128 时为 64</text>
+<line x1="1220" y1="24" x2="1220" y2="420" stroke="#646a73" stroke-width="1.5" stroke-dasharray="6 5"/>
+</svg>

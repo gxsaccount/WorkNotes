@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="800" fill="#ffffff"/>
+<rect x="110" y="60" width="339.52695636098184" height="520" fill="#fff1dc"/>
+<rect x="449.52695636098184" y="60" width="250.47304363901816" height="520" fill="#e1eaff"/>
+<line x1="110.0" y1="60" x2="110.0" y2="580" stroke="#fff" stroke-width="1.5"/>
+<line x1="306.66666666666663" y1="60" x2="306.66666666666663" y2="580" stroke="#fff" stroke-width="1.5"/>
+<line x1="503.3333333333333" y1="60" x2="503.3333333333333" y2="580" stroke="#fff" stroke-width="1.5"/>
+<line x1="700.0" y1="60" x2="700.0" y2="580" stroke="#fff" stroke-width="1.5"/>
+<line x1="110" y1="472.2275008046164" x2="700" y2="472.2275008046164" stroke="#fff" stroke-width="1.5"/>
+<line x1="110" y1="266.11375040230814" x2="700" y2="266.11375040230814" stroke="#fff" stroke-width="1.5"/>
+<line x1="110" y1="60.0" x2="700" y2="60.0" stroke="#fff" stroke-width="1.5"/>
+<rect x="110" y="60" width="590" height="520" fill="none" stroke="#d5d9de" stroke-width="1.5"/>
+<text x="110.0" y="604" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0.1</text>
+<text x="306.66666666666663" y="604" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="503.3333333333333" y="604" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">10</text>
+<text x="700.0" y="604" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">100</text>
+<text x="100" y="477.2275008046164" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0.1</text>
+<text x="100" y="271.11375040230814" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="100" y="65.0" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">10</text>
+<text x="405.0" y="650" font-size="15" font-weight="normal" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">横坐标　算术强度 I = 浮点运算次数 ÷ 搬运的字节数（FLOP / Byte，对数坐标）</text>
+<text x="30" y="320.0" transform="rotate(-90 30 320.0)" text-anchor="middle" font-size="15" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">纵坐标　性能 P = 浮点运算次数 ÷ 运行时间（TFLOPS，对数坐标）</text>
+<line x1="110.0" y1="541.7377489105336" x2="449.52695636098184" y2="185.90126922455335" stroke="#f29600" stroke-width="4"/>
+<line x1="110" y1="185.90126922455335" x2="700" y2="185.90126922455335" stroke="#3370ff" stroke-width="4"/>
+<line x1="449.52695636098184" y1="185.90126922455335" x2="449.52695636098184" y2="580" stroke="#f29600" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="122.0" y="84" font-size="17" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">访存受限</text>
+<text x="688" y="84" font-size="17" font-weight="600" text-anchor="end" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">计算受限</text>
+<text x="249.03641257544996" y="351.35007631371525" font-size="15" font-weight="600" text-anchor="end" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">斜线段：P = β · I</text>
+<text x="249.03641257544996" y="373.35007631371525" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">对数坐标下斜率为 1</text>
+<text x="688" y="173.90126922455335" font-size="15" font-weight="600" text-anchor="end" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">水平线段：P = π</text>
+<text x="122" y="211.90126922455335" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">实测算力 2.45 TFLOPS（理论 2.53）</text>
+<circle cx="449.52695636098184" cy="185.90126922455335" r="7" fill="#f29600" stroke="#fff" stroke-width="2"/>
+<text x="463.52695636098184" y="215.90126922455335" font-size="15" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">脊点 I = π ÷ β = 5.3</text>
+<text x="449.52695636098184" y="626" font-size="14" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">脊点 5.3</text>
+<circle cx="247.5" cy="401.6" r="4.5" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+<circle cx="306.7" cy="339.6" r="4.5" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+<circle cx="365.9" cy="279.6" r="4.5" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+<circle cx="425.1" cy="224.0" r="4.5" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+<circle cx="484.3" cy="203.6" r="4.5" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+<circle cx="543.5" cy="193.9" r="4.5" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+<circle cx="661.9" cy="185.2" r="4.5" fill="#1f2329" stroke="#fff" stroke-width="2"/>
+<circle cx="247.5" cy="401.6" r="7.5" fill="#f29600" stroke="#fff" stroke-width="2"/>
+<circle cx="661.9" cy="185.2" r="7.5" fill="#3370ff" stroke="#fff" stroke-width="2"/>
+<circle cx="543.5" cy="299.3" r="7.5" fill="#646a73" stroke="#fff" stroke-width="2"/>
+<text x="263.46410085275033" y="399.64947783753894" font-size="15" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">① 每个数 1 次 FMA</text>
+<text x="263.46410085275033" y="421.64947783753894" font-size="15" font-weight="normal" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">I = 0.5，P = 0.22</text>
+<text x="690" y="241.90126922455335" font-size="15" font-weight="600" text-anchor="end" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">② 每个数 128 次 FMA</text>
+<text x="690" y="263.90126922455335" font-size="15" font-weight="normal" text-anchor="end" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">I = 64，P = 2.47</text>
+<text x="559.4769299223319" y="329.3291686911945" font-size="15" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">③ v2（3.4 节）</text>
+<text x="559.4769299223319" y="351.3291686911945" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">I = 16，P = 0.69</text>
+<text x="559.4769299223319" y="385.3291686911945" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">离水平线段还有</text>
+<text x="559.4769299223319" y="405.3291686911945" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2.45 ÷ 0.69 ≈ 3.5 倍</text>
+<text x="690" y="510" font-size="13" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">小圆点：同一个测试 kernel，</text>
+<text x="690" y="532" font-size="13" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个数做 1、2、4、…、128 次 FMA</text>
+<line x1="730" y1="60" x2="730" y2="580" stroke="#646a73" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="760" y="72" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">三种位置各有一个实例</text>
+<rect x="760" y="90" width="4" height="94" rx="0" fill="#f29600" stroke="none" stroke-width="0"/>
+<text x="776" y="112" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">点贴近斜线段：访存受限，P ≈ β · I。</text>
+<text x="776" y="135" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">提高 I（分块复用，3.3 节）才有效。</text>
+<text x="776" y="160" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">图中 ①：测试 kernel，每个数 1 次 FMA</text>
+<rect x="760" y="220" width="4" height="94" rx="0" fill="#3370ff" stroke="none" stroke-width="0"/>
+<text x="776" y="242" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">点贴近水平线段：计算受限，P ≈ π。</text>
+<text x="776" y="265" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">减少地址计算等非计算指令（3.7、3.10 节）。</text>
+<text x="776" y="290" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">图中 ②：同一个 kernel，每个数 128 次 FMA</text>
+<rect x="760" y="350" width="4" height="139" rx="0" fill="#646a73" stroke="none" stroke-width="0"/>
+<text x="776" y="372" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">点在屋顶下方，离两条线都远：</text>
+<text x="776" y="395" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">带宽和算力都没用满，</text>
+<text x="776" y="418" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">受延迟、同步等限制，要用 ncu 定位（2.3 节）。</text>
+<text x="776" y="443" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">图中 ③：v2。I 同样是 16，</text>
+<text x="776" y="465" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">测试 kernel 做到了 2.24</text>
+<text x="30" y="698" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">四个量怎么得到（本机实测）</text>
+<rect x="30" y="712" width="270" height="74" rx="8" fill="#fff" stroke="#3370ff" stroke-width="1.5"/>
+<text x="44" y="734" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">理论算力 π</text>
+<text x="44" y="757" font-size="17" font-weight="600" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2.53 TFLOPS</text>
+<text x="44" y="777" font-size="11.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">128 FLOP/周期/SM × 14 SM × 1.41 GHz</text>
+<rect x="317" y="712" width="270" height="74" rx="8" fill="#fff" stroke="#3370ff" stroke-width="1.5"/>
+<text x="331" y="734" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">实测算力</text>
+<text x="331" y="757" font-size="17" font-weight="600" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2.45 TFLOPS（理论的 97%）</text>
+<text x="331" y="777" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">FMA 微基准：运算次数 ÷ 耗时</text>
+<rect x="604" y="712" width="270" height="74" rx="8" fill="#fff" stroke="#f29600" stroke-width="1.5"/>
+<text x="618" y="734" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">理论带宽 β</text>
+<text x="618" y="757" font-size="17" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">整卡 2.04 TB/s</text>
+<text x="618" y="777" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">芯片规格；本机是 MIG 切片，没有单独的规格</text>
+<rect x="891" y="712" width="270" height="74" rx="8" fill="#fff" stroke="#f29600" stroke-width="1.5"/>
+<text x="905" y="734" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">实测带宽</text>
+<text x="905" y="757" font-size="17" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0.46 TB/s</text>
+<text x="905" y="777" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">只读微基准：读取字节数 ÷ 耗时</text>
+</svg>

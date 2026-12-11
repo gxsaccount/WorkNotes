@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="716" viewBox="0 0 1200 716">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="716" fill="#ffffff"/>
+<text x="35" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">① 主机端启动：&lt;&lt;&lt;…&gt;&gt;&gt; 里的四项配置</text>
+<rect x="35" y="50" width="1130" height="46" rx="8" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<text x="60" y="81" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">gemm_v0_naive</text>
+<text x="200.4" y="81" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">&lt;&lt;&lt;</text>
+<rect x="229.8" y="57" width="49.2" height="32" rx="4" fill="#e1eaff" stroke="none" stroke-width="0"/>
+<text x="232.8" y="81" font-size="18" font-weight="600" text-anchor="start" fill="#3370ff" font-family="Menlo,Monaco,monospace">grid</text>
+<text x="276.0" y="81" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">, </text>
+<rect x="294.6" y="57" width="60.0" height="32" rx="4" fill="#dcf4f3" stroke="none" stroke-width="0"/>
+<text x="297.6" y="81" font-size="18" font-weight="600" text-anchor="start" fill="#0e9f9b" font-family="Menlo,Monaco,monospace">block</text>
+<text x="351.6" y="81" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">, </text>
+<rect x="370.20000000000005" y="57" width="16.8" height="32" rx="4" fill="#fff1dc" stroke="none" stroke-width="0"/>
+<text x="373.20000000000005" y="81" font-size="18" font-weight="600" text-anchor="start" fill="#f29600" font-family="Menlo,Monaco,monospace">0</text>
+<text x="384.00000000000006" y="81" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">, </text>
+<rect x="402.6000000000001" y="57" width="70.80000000000001" height="32" rx="4" fill="#f0e6fa" stroke="none" stroke-width="0"/>
+<text x="405.6000000000001" y="81" font-size="18" font-weight="600" text-anchor="start" fill="#8e4ec6" font-family="Menlo,Monaco,monospace">stream</text>
+<text x="470.4000000000001" y="81" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">&gt;&gt;&gt;</text>
+<rect x="499.80000000000007" y="57" width="200.4" height="32" rx="4" fill="#eef0f3" stroke="none" stroke-width="0"/>
+<text x="502.80000000000007" y="81" font-size="18" font-weight="600" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">(M, N, K, A, B, C)</text>
+<text x="697.2" y="81" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">;</text>
+<text x="748.0" y="81" font-size="13.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">小括号里是参数，见 ②</text>
+<line x1="254.4" y1="96" x2="169.5" y2="126" stroke="#3370ff" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="254.4" cy="96" r="3.5" fill="#3370ff"/>
+<circle cx="169.5" cy="126" r="3.5" fill="#3370ff"/>
+<line x1="324.6" y1="96" x2="456.0" y2="126" stroke="#0e9f9b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="324.6" cy="96" r="3.5" fill="#0e9f9b"/>
+<circle cx="456.0" cy="126" r="3.5" fill="#0e9f9b"/>
+<line x1="378.6" y1="96" x2="742.5" y2="126" stroke="#f29600" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="378.6" cy="96" r="3.5" fill="#f29600"/>
+<circle cx="742.5" cy="126" r="3.5" fill="#f29600"/>
+<line x1="438.0000000000001" y1="96" x2="1029.0" y2="126" stroke="#8e4ec6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="438.0000000000001" cy="96" r="3.5" fill="#8e4ec6"/>
+<circle cx="1029.0" cy="126" r="3.5" fill="#8e4ec6"/>
+<rect x="34" y="126" width="271" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="34" y="126" width="8" height="96" rx="4" fill="#3370ff" stroke="#3370ff" stroke-width="0"/>
+<text x="56" y="160" font-size="18" font-weight="600" text-anchor="start" fill="#3370ff" font-family="Menlo,Monaco,monospace">grid</text>
+<text x="111.2" y="160" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">block 的数量</text>
+<text x="56" y="189" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">可以写成三维 (x, y, z)</text>
+<text x="56" y="211" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">grid 太小时 SM 吃不饱</text>
+<rect x="320.5" y="126" width="271" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="320.5" y="126" width="8" height="96" rx="4" fill="#0e9f9b" stroke="#0e9f9b" stroke-width="0"/>
+<text x="342.5" y="160" font-size="18" font-weight="600" text-anchor="start" fill="#0e9f9b" font-family="Menlo,Monaco,monospace">block</text>
+<text x="408.5" y="160" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个 block 的线程数</text>
+<text x="342.5" y="189" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">三维，总共不超过 1024 个</text>
+<text x="342.5" y="211" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">x 相邻的线程排在同一个 warp 里</text>
+<rect x="607.0" y="126" width="271" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="607.0" y="126" width="8" height="96" rx="4" fill="#f29600" stroke="#f29600" stroke-width="0"/>
+<text x="629.0" y="160" font-size="18" font-weight="600" text-anchor="start" fill="#f29600" font-family="Menlo,Monaco,monospace">0</text>
+<text x="651.8" y="160" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">动态 shared memory 字节数</text>
+<text x="629.0" y="189" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个 block 额外申请的大小</text>
+<text x="629.0" y="211" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">不写时为 0；超过上限时启动失败</text>
+<rect x="893.5" y="126" width="271" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="893.5" y="126" width="8" height="96" rx="4" fill="#8e4ec6" stroke="#8e4ec6" stroke-width="0"/>
+<text x="915.5" y="160" font-size="18" font-weight="600" text-anchor="start" fill="#8e4ec6" font-family="Menlo,Monaco,monospace">stream</text>
+<text x="992.3" y="160" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">放进哪条流</text>
+<text x="915.5" y="189" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">不写时为默认流</text>
+<text x="915.5" y="211" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">同一条流里的 kernel 依次执行</text>
+<text x="35" y="252" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">② kernel 的参数：所有线程拿到同一份</text>
+<rect x="35" y="268" width="1130" height="46" rx="8" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="57" y="275" width="114.0" height="32" rx="4" fill="#eef0f3" stroke="none" stroke-width="0"/>
+<text x="60" y="299" font-size="18" font-weight="600" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">__global__</text>
+<text x="168.0" y="299" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace"> void gemm_v0_naive</text>
+<text x="373.20000000000005" y="299" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">(</text>
+<rect x="381.00000000000006" y="275" width="211.20000000000002" height="32" rx="4" fill="#e1eaff" stroke="none" stroke-width="0"/>
+<text x="384.00000000000006" y="299" font-size="18" font-weight="600" text-anchor="start" fill="#3370ff" font-family="Menlo,Monaco,monospace">int M, int N, int K</text>
+<text x="589.2" y="299" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">, </text>
+<rect x="607.8000000000001" y="275" width="438.0" height="32" rx="4" fill="#f0e6fa" stroke="none" stroke-width="0"/>
+<text x="610.8000000000001" y="299" font-size="18" font-weight="600" text-anchor="start" fill="#8e4ec6" font-family="Menlo,Monaco,monospace">const float* A, const float* B, float* C</text>
+<text x="1042.8000000000002" y="299" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">)</text>
+<line x1="114.0" y1="314" x2="217.0" y2="344" stroke="#1f2329" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="114.0" cy="314" r="3.5" fill="#1f2329"/>
+<circle cx="217.0" cy="344" r="3.5" fill="#1f2329"/>
+<line x1="486.6000000000001" y1="314" x2="595.0" y2="344" stroke="#3370ff" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="486.6000000000001" cy="314" r="3.5" fill="#3370ff"/>
+<circle cx="595.0" cy="344" r="3.5" fill="#3370ff"/>
+<line x1="826.8000000000001" y1="314" x2="973.0" y2="344" stroke="#8e4ec6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="826.8000000000001" cy="314" r="3.5" fill="#8e4ec6"/>
+<circle cx="973.0" cy="344" r="3.5" fill="#8e4ec6"/>
+<rect x="35" y="344" width="364" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="35" y="344" width="8" height="96" rx="4" fill="#1f2329" stroke="#1f2329" stroke-width="0"/>
+<text x="57" y="378" font-size="18" font-weight="600" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">__global__</text>
+<text x="177.0" y="378" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">由主机启动、在 GPU 上执行</text>
+<text x="57" y="407" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">返回类型只能是 void</text>
+<text x="57" y="429" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">调用时把启动配置写在 &lt;&lt;&lt;…&gt;&gt;&gt; 里</text>
+<rect x="413" y="344" width="364" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="413" y="344" width="8" height="96" rx="4" fill="#3370ff" stroke="#3370ff" stroke-width="0"/>
+<text x="435" y="378" font-size="18" font-weight="600" text-anchor="start" fill="#3370ff" font-family="Menlo,Monaco,monospace">int M, int N, int K</text>
+<text x="435" y="407" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">值参数。所有线程读到同一份</text>
+<text x="435" y="429" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">硬件把参数放在常量存储区，读取时经过常量缓存</text>
+<rect x="791" y="344" width="364" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="791" y="344" width="8" height="96" rx="4" fill="#8e4ec6" stroke="#8e4ec6" stroke-width="0"/>
+<text x="813" y="378" font-size="18" font-weight="600" text-anchor="start" fill="#8e4ec6" font-family="Menlo,Monaco,monospace">const float* A, …, float* C</text>
+<text x="813" y="407" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">指针参数。全局内存的地址，所有线程都能访问</text>
+<text x="813" y="429" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个线程读写哪个地址，由线程编号算出来</text>
+<text x="35" y="470" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">③ kernel 内部：用内置变量算出自己负责的位置</text>
+<rect x="35" y="486" width="1130" height="46" rx="8" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<text x="60" y="517" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">const int </text>
+<rect x="165.0" y="493" width="38.400000000000006" height="32" rx="4" fill="#e4f5e6" stroke="none" stroke-width="0"/>
+<text x="168.0" y="517" font-size="18" font-weight="600" text-anchor="start" fill="#2ea043" font-family="Menlo,Monaco,monospace">row</text>
+<text x="200.4" y="517" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace"> = </text>
+<rect x="229.8" y="493" width="114.0" height="32" rx="4" fill="#e1eaff" stroke="none" stroke-width="0"/>
+<text x="232.8" y="517" font-size="18" font-weight="600" text-anchor="start" fill="#3370ff" font-family="Menlo,Monaco,monospace">blockIdx.x</text>
+<text x="340.8" y="517" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace"> * </text>
+<rect x="370.20000000000005" y="493" width="114.0" height="32" rx="4" fill="#dcf4f3" stroke="none" stroke-width="0"/>
+<text x="373.20000000000005" y="517" font-size="18" font-weight="600" text-anchor="start" fill="#0e9f9b" font-family="Menlo,Monaco,monospace">blockDim.x</text>
+<text x="481.20000000000005" y="517" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace"> + </text>
+<rect x="510.6" y="493" width="124.80000000000001" height="32" rx="4" fill="#f0e6fa" stroke="none" stroke-width="0"/>
+<text x="513.6" y="517" font-size="18" font-weight="600" text-anchor="start" fill="#8e4ec6" font-family="Menlo,Monaco,monospace">threadIdx.x</text>
+<text x="632.4000000000001" y="517" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="Menlo,Monaco,monospace">;</text>
+<text x="683.2" y="517" font-size="13.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">y 方向同理，得到 col</text>
+<line x1="286.8" y1="532" x2="217.0" y2="562" stroke="#3370ff" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="286.8" cy="532" r="3.5" fill="#3370ff"/>
+<circle cx="217.0" cy="562" r="3.5" fill="#3370ff"/>
+<line x1="427.20000000000005" y1="532" x2="595.0" y2="562" stroke="#0e9f9b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="427.20000000000005" cy="532" r="3.5" fill="#0e9f9b"/>
+<circle cx="595.0" cy="562" r="3.5" fill="#0e9f9b"/>
+<line x1="573.0" y1="532" x2="973.0" y2="562" stroke="#8e4ec6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="573.0" cy="532" r="3.5" fill="#8e4ec6"/>
+<circle cx="973.0" cy="562" r="3.5" fill="#8e4ec6"/>
+<rect x="35" y="562" width="364" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="35" y="562" width="8" height="96" rx="4" fill="#3370ff" stroke="#3370ff" stroke-width="0"/>
+<text x="57" y="596" font-size="18" font-weight="600" text-anchor="start" fill="#3370ff" font-family="Menlo,Monaco,monospace">blockIdx.x</text>
+<text x="177.0" y="596" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">block 在 grid 中的编号</text>
+<text x="57" y="625" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">有 x、y、z 三个分量</text>
+<text x="57" y="647" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">决定这个 block 负责 C 的哪个子块</text>
+<rect x="413" y="562" width="364" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="413" y="562" width="8" height="96" rx="4" fill="#0e9f9b" stroke="#0e9f9b" stroke-width="0"/>
+<text x="435" y="596" font-size="18" font-weight="600" text-anchor="start" fill="#0e9f9b" font-family="Menlo,Monaco,monospace">blockDim.x</text>
+<text x="555.0" y="596" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">启动配置的只读副本</text>
+<text x="435" y="625" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">gridDim 同理</text>
+<text x="435" y="647" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">用来计算全局坐标、判断是否越界</text>
+<rect x="791" y="562" width="364" height="96" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1"/>
+<rect x="791" y="562" width="8" height="96" rx="4" fill="#8e4ec6" stroke="#8e4ec6" stroke-width="0"/>
+<text x="813" y="596" font-size="18" font-weight="600" text-anchor="start" fill="#8e4ec6" font-family="Menlo,Monaco,monospace">threadIdx.x</text>
+<text x="943.8" y="596" font-size="15.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">线程在 block 内的编号</text>
+<text x="813" y="625" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">按编号顺序每 32 个线程组成一个 warp</text>
+<text x="813" y="647" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 × 32 的 block 里，一行是一个 warp</text>
+<rect x="35" y="674" width="1130" height="36" rx="6" fill="#e4f5e6" stroke="none" stroke-width="0"/>
+<text x="50" y="694" font-size="18" font-weight="600" text-anchor="start" fill="#2ea043" font-family="Menlo,Monaco,monospace">row</text>
+<text x="94.4" y="694" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">是这个线程在 grid 中的坐标，决定它读写哪些数据，例如 A[row * K + k]、C[row * N + col]</text>
+</svg>

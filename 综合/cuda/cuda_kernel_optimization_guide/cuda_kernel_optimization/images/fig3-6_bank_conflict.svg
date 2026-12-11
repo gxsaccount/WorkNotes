@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="520" fill="#ffffff"/>
+<text x="24" y="40" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">① 每次读 1 个字，线程之间步长 4 个字</text>
+<text x="24" y="74" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">线程 0 ~ 31</text>
+<rect x="24" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="35" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="46" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="57" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="68" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="79" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="90" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="101" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="112" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="123" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="134" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="145" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="156" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="167" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="178" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="189" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="200" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="211" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="222" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="233" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="244" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="255" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="266" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="277" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="288" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="299" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="310" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="321" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="332" y="90" width="10" height="26" rx="2" fill="#e5484d" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="343" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="354" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<rect x="365" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#e5484d" stroke-width="0.5"/>
+<text x="29.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="73.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="117.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="161.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="205.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="249.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="293.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="337.5" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="24" y="170" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">线程 t 读第 4t + n 个字</text>
+<text x="24" y="195" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">8 个 bank 各被访问 4 次，分 4 次服务</text>
+<text x="24" y="220" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">实测 4.0 个周期，128 字节</text>
+<line x1="400" y1="24" x2="400" y2="490" stroke="#646a73" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="424" y="40" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">② 每次读 16 字节，相邻线程读相邻的 16 字节</text>
+<text x="424" y="74" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 1（线程 0 ~ 7）</text>
+<rect x="424" y="90" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="435" y="90" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="446" y="90" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="457" y="90" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="468" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="479" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="490" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="501" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="512" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="523" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="534" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="545" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="556" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="567" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="578" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="589" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="600" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="611" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="622" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="633" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="644" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="655" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="666" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="677" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="688" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="699" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="710" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="721" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="732" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="743" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="754" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="765" y="90" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<text x="424" y="152" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 2（线程 8 ~ 15）</text>
+<rect x="424" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="435" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="446" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="457" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="468" y="168" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="479" y="168" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="490" y="168" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="501" y="168" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="512" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="523" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="534" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="545" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="556" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="567" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="578" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="589" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="600" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="611" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="622" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="633" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="644" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="655" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="666" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="677" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="688" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="699" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="710" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="721" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="732" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="743" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="754" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="765" y="168" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<text x="424" y="230" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 3（线程 16 ~ 23）</text>
+<rect x="424" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="435" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="446" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="457" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="468" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="479" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="490" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="501" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="512" y="246" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="523" y="246" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="534" y="246" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="545" y="246" width="10" height="26" rx="2" fill="#3370ff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="556" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="567" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="578" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="589" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="600" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="611" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="622" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="633" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="644" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="655" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="666" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="677" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="688" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="699" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="710" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="721" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="732" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="743" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="754" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="765" y="246" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<text x="424" y="308" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 4（线程 24 ~ 31）</text>
+<rect x="424" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="435" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="446" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="457" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="468" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="479" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="490" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="501" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="512" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="523" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="534" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="545" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="556" y="324" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="567" y="324" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="578" y="324" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="589" y="324" width="10" height="26" rx="2" fill="#9dbdff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="600" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="611" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="622" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="633" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="644" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="655" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="666" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="677" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="688" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="699" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="710" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="721" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="732" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="743" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="754" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<rect x="765" y="324" width="10" height="26" rx="2" fill="#e1eaff" stroke="#3370ff" stroke-width="0.5"/>
+<text x="424" y="404" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">一条指令分 4 个阶段，每个阶段服务 8 个线程</text>
+<text x="424" y="429" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个阶段读的 32 个字铺满 32 个 bank，没有冲突</text>
+<text x="424" y="454" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">实测 4.2 个周期，512 字节</text>
+<line x1="800" y1="24" x2="800" y2="490" stroke="#646a73" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="824" y="40" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">③ 每次读 16 字节，线程之间步长 16 个字</text>
+<text x="824" y="74" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 1（线程 0 ~ 7）</text>
+<rect x="824" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="835" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="846" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="857" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="868" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="879" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="890" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="901" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="912" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="923" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="934" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="945" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="956" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="967" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="978" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="989" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1000" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1011" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1022" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1033" y="90" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1044" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1055" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1066" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1077" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1088" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1099" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1110" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1121" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1132" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1143" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1154" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1165" y="90" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<text x="846.0" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="1022.0" y="129" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="824" y="152" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 2（线程 8 ~ 15）</text>
+<rect x="824" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="835" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="846" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="857" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="868" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="879" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="890" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="901" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="912" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="923" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="934" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="945" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="956" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="967" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="978" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="989" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1000" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1011" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1022" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1033" y="168" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1044" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1055" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1066" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1077" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1088" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1099" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1110" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1121" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1132" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1143" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1154" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1165" y="168" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<text x="846.0" y="207" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="1022.0" y="207" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="824" y="230" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 3（线程 16 ~ 23）</text>
+<rect x="824" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="835" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="846" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="857" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="868" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="879" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="890" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="901" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="912" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="923" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="934" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="945" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="956" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="967" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="978" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="989" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1000" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1011" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1022" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1033" y="246" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1044" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1055" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1066" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1077" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1088" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1099" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1110" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1121" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1132" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1143" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1154" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1165" y="246" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<text x="846.0" y="285" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="1022.0" y="285" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="824" y="308" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">阶段 4（线程 24 ~ 31）</text>
+<rect x="824" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="835" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="846" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="857" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="868" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="879" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="890" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="901" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="912" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="923" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="934" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="945" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="956" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="967" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="978" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="989" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1000" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1011" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1022" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1033" y="324" width="10" height="26" rx="2" fill="#f29600" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1044" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1055" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1066" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1077" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1088" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1099" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1110" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1121" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1132" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1143" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1154" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<rect x="1165" y="324" width="10" height="26" rx="2" fill="#eef0f3" stroke="#f29600" stroke-width="0.5"/>
+<text x="846.0" y="363" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="1022.0" y="363" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">×4</text>
+<text x="824" y="404" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">线程 t 读第 16t ~ 16t + 3 个字</text>
+<text x="824" y="429" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个阶段的 8 个线程只落在 8 个 bank 上，各访问 4 次</text>
+<text x="824" y="454" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">实测 16.0 个周期，512 字节</text>
+<text x="24" y="506" font-size="13.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个格子是一个 bank（4 字节），bank 编号 = 字地址 mod 32；② 中交替深浅的 8 组、每组 4 个格子，是 8 个线程各自读的 4 个字</text>
+</svg>
