@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="470" fill="#ffffff"/>
+<text x="20" y="40" font-size="18" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">不 swizzle：同一列的数挤在一起</text>
+<text x="20" y="70" font-size="12.5" font-weight="end" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">chunk</text>
+<text x="119.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<text x="179.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="239.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<text x="299.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="20" y="107" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 0</text>
+<rect x="90" y="84" width="57" height="34" rx="3" fill="#e1eaff" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="150" y="84" width="57" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="210" y="84" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="270" y="84" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="20" y="144" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 1</text>
+<rect x="90" y="121" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="150" y="121" width="57" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="210" y="121" width="57" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="270" y="121" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<text x="20" y="181" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 2</text>
+<rect x="90" y="158" width="57" height="34" rx="3" fill="#e1eaff" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="150" y="158" width="57" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="210" y="158" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="270" y="158" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="20" y="218" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 3</text>
+<rect x="90" y="195" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="150" y="195" width="57" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="210" y="195" width="57" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="270" y="195" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<text x="20" y="255" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 4</text>
+<rect x="90" y="232" width="57" height="34" rx="3" fill="#e1eaff" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="150" y="232" width="57" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="210" y="232" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="270" y="232" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="20" y="292" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 5</text>
+<rect x="90" y="269" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="150" y="269" width="57" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="210" y="269" width="57" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="270" y="269" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<text x="20" y="329" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 6</text>
+<rect x="90" y="306" width="57" height="34" rx="3" fill="#e1eaff" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="150" y="306" width="57" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="210" y="306" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="270" y="306" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="20" y="366" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 7</text>
+<rect x="90" y="343" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#e5484d" stroke-width="3"/>
+<text x="118.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="150" y="343" width="57" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="178.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="210" y="343" width="57" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="238.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="270" y="343" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="298.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<text x="20" y="394" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 chunk 0 的 8 个地址只落在 2 个位置上</text>
+<text x="20" y="418" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个位置被 4 个线程访问：4 路冲突</text>
+<line x1="350" y1="24" x2="350" y2="440" stroke="#646a73" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="372" y="40" font-size="18" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">swizzle：位置异或「行组号」（BK = 32）</text>
+<text x="372" y="70" font-size="12.5" font-weight="end" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">chunk</text>
+<text x="471.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<text x="531.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="591.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<text x="651.0" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="372" y="107" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 0</text>
+<rect x="442" y="84" width="57" height="34" rx="3" fill="#e1eaff" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="502" y="84" width="57" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="562" y="84" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="622" y="84" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="372" y="144" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 1</text>
+<rect x="442" y="121" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="502" y="121" width="57" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="562" y="121" width="57" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="622" y="121" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<text x="372" y="181" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 2</text>
+<rect x="442" y="158" width="57" height="34" rx="3" fill="#fff1dc" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="502" y="158" width="57" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="562" y="158" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="622" y="158" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<text x="372" y="218" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 3</text>
+<rect x="442" y="195" width="57" height="34" rx="3" fill="#fdecec" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="502" y="195" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="562" y="195" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="622" y="195" width="57" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<text x="372" y="255" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 4</text>
+<rect x="442" y="232" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="502" y="232" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="562" y="232" width="57" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="622" y="232" width="57" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="372" y="292" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 5</text>
+<rect x="442" y="269" width="57" height="34" rx="3" fill="#eceef1" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="502" y="269" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="562" y="269" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="622" y="269" width="57" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<text x="372" y="329" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 6</text>
+<rect x="442" y="306" width="57" height="34" rx="3" fill="#f0e6fa" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="502" y="306" width="57" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="562" y="306" width="57" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="622" y="306" width="57" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<text x="372" y="366" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 7</text>
+<rect x="442" y="343" width="57" height="34" rx="3" fill="#fbe6f5" stroke="#2ea043" stroke-width="3"/>
+<text x="470.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="502" y="343" width="57" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="530.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="562" y="343" width="57" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="590.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="622" y="343" width="57" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="650.5" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<text x="372" y="394" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 chunk 0 的 8 个地址落在 8 个不同位置上</text>
+<text x="372" y="418" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">没有冲突；每行内部连续存放，写入也不冲突</text>
+<line x1="780" y1="24" x2="780" y2="440" stroke="#646a73" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="802" y="40" font-size="18" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">BK ≥ 64：一行就是一个 128 字节段</text>
+<text x="802" y="70" font-size="12.5" font-weight="end" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">chunk</text>
+<text x="890.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<text x="929.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="968.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<text x="1007.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="1046.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<text x="1085.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<text x="1124.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<text x="1163.5" y="70" font-size="12.5" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<text x="802" y="107" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 0</text>
+<rect x="872" y="84" width="36" height="34" rx="3" fill="#e1eaff" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="911" y="84" width="36" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="950" y="84" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="989" y="84" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="1028" y="84" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="1067" y="84" width="36" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="1106" y="84" width="36" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="1145" y="84" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="107" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<text x="802" y="144" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 1</text>
+<rect x="872" y="121" width="36" height="34" rx="3" fill="#fff1dc" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="911" y="121" width="36" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="950" y="121" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="989" y="121" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="1028" y="121" width="36" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="1067" y="121" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="1106" y="121" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="1145" y="121" width="36" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<text x="802" y="181" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 2</text>
+<rect x="872" y="158" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="911" y="158" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="950" y="158" width="36" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="989" y="158" width="36" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="1028" y="158" width="36" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="1067" y="158" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="1106" y="158" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="1145" y="158" width="36" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="181" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<text x="802" y="218" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 3</text>
+<rect x="872" y="195" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="911" y="195" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="950" y="195" width="36" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="989" y="195" width="36" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="1028" y="195" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="1067" y="195" width="36" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="1106" y="195" width="36" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="1145" y="195" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<text x="802" y="255" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 4</text>
+<rect x="872" y="232" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="911" y="232" width="36" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="950" y="232" width="36" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="989" y="232" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="1028" y="232" width="36" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="1067" y="232" width="36" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="1106" y="232" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="1145" y="232" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="255" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="802" y="292" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 5</text>
+<rect x="872" y="269" width="36" height="34" rx="3" fill="#fdecec" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="911" y="269" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="950" y="269" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="989" y="269" width="36" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="1028" y="269" width="36" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="1067" y="269" width="36" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="1106" y="269" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="1145" y="269" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="292" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<text x="802" y="329" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 6</text>
+<rect x="872" y="306" width="36" height="34" rx="3" fill="#eceef1" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="911" y="306" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="950" y="306" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="989" y="306" width="36" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="1028" y="306" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="1067" y="306" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="1106" y="306" width="36" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="1145" y="306" width="36" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="329" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="802" y="366" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">行 7</text>
+<rect x="872" y="343" width="36" height="34" rx="3" fill="#fbe6f5" stroke="#2ea043" stroke-width="3"/>
+<text x="890.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="911" y="343" width="36" height="34" rx="3" fill="#eceef1" stroke="#fff" stroke-width="1"/>
+<text x="929.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="950" y="343" width="36" height="34" rx="3" fill="#fdecec" stroke="#fff" stroke-width="1"/>
+<text x="968.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="989" y="343" width="36" height="34" rx="3" fill="#dcf4f3" stroke="#fff" stroke-width="1"/>
+<text x="1007.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="1028" y="343" width="36" height="34" rx="3" fill="#f0e6fa" stroke="#fff" stroke-width="1"/>
+<text x="1046.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="1067" y="343" width="36" height="34" rx="3" fill="#e4f5e6" stroke="#fff" stroke-width="1"/>
+<text x="1085.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="1106" y="343" width="36" height="34" rx="3" fill="#fff1dc" stroke="#fff" stroke-width="1"/>
+<text x="1124.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="1145" y="343" width="36" height="34" rx="3" fill="#e1eaff" stroke="#fff" stroke-width="1"/>
+<text x="1163.0" y="366" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0</text>
+<text x="802" y="394" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">异或的键换成「行号 mod 8」</text>
+<text x="802" y="418" font-size="14.5" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读任意一列都是 8 个不同位置</text>
+<text x="20" y="466" font-size="13.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">格子里是实际存放位置：128 字节段内第几个 16 字节（0 ~ 7）。同一列的格子落在同一组 bank 上。</text>
+</svg>

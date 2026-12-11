@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="470" fill="#ffffff"/>
+<text x="40" y="44" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">只驻留 1 个 warp</text>
+<text x="78" y="112" font-size="14" font-weight="600" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">warp 0</text>
+<rect x="90" y="80" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="109.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="132" y="80" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="151.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="174" y="80" width="38" height="52" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="193.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">等待</text>
+<rect x="216" y="80" width="38" height="52" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="235.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">等待</text>
+<rect x="258" y="80" width="38" height="52" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="277.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">等待</text>
+<rect x="300" y="80" width="38" height="52" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="319.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">等待</text>
+<rect x="342" y="80" width="38" height="52" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="361.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">等待</text>
+<rect x="384" y="80" width="38" height="52" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="403.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">等待</text>
+<rect x="426" y="80" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="445.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="468" y="80" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="487.0" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="510" y="80" width="38" height="52" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="552" y="80" width="38" height="52" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="78" y="174" font-size="14" font-weight="600" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射端口</text>
+<rect x="90" y="142" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="109.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="132" y="142" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="151.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="174" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="193.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<rect x="216" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="235.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<rect x="258" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="277.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<rect x="300" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="319.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<rect x="342" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="361.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<rect x="384" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="403.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<rect x="426" y="142" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="445.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="468" y="142" width="38" height="52" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="487.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射</text>
+<rect x="510" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="529.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<rect x="552" y="142" width="38" height="52" rx="5" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="571.0" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">空闲</text>
+<text x="90" y="226" font-size="16" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">12 个周期只发射了 4 条指令，其余时间端口空着。</text>
+<text x="90" y="254" font-size="16" font-weight="600" text-anchor="#e5484d" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">瓶颈是等待时间，不是运算速度。</text>
+<text x="620" y="44" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">驻留多个 warp：轮流发射</text>
+<text x="658" y="97" font-size="14" font-weight="600" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">warp 0</text>
+<rect x="670" y="72" width="38" height="34" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="712" y="72" width="38" height="34" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="754" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="796" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="838" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="880" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="922" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="964" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1006" y="72" width="38" height="34" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="1048" y="72" width="38" height="34" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="1090" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1132" y="72" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="658" y="139" font-size="14" font-weight="600" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">warp 1</text>
+<rect x="670" y="114" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="712" y="114" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="754" y="114" width="38" height="34" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<rect x="796" y="114" width="38" height="34" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<rect x="838" y="114" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="880" y="114" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="922" y="114" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="964" y="114" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1006" y="114" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1048" y="114" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1090" y="114" width="38" height="34" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<rect x="1132" y="114" width="38" height="34" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<text x="658" y="181" font-size="14" font-weight="600" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">warp 2</text>
+<rect x="670" y="156" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="712" y="156" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="754" y="156" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="796" y="156" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="838" y="156" width="38" height="34" rx="5" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<rect x="880" y="156" width="38" height="34" rx="5" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<rect x="922" y="156" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="964" y="156" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1006" y="156" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1048" y="156" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1090" y="156" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1132" y="156" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="658" y="223" font-size="14" font-weight="600" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">warp 3</text>
+<rect x="670" y="198" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="712" y="198" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="754" y="198" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="796" y="198" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="838" y="198" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="880" y="198" width="38" height="34" rx="5" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<rect x="922" y="198" width="38" height="34" rx="5" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.2"/>
+<rect x="964" y="198" width="38" height="34" rx="5" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.2"/>
+<rect x="1006" y="198" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1048" y="198" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1090" y="198" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<rect x="1132" y="198" width="38" height="34" rx="5" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="658" y="277" font-size="14" font-weight="600" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射端口</text>
+<rect x="670" y="248" width="38" height="50" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="689.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W0</text>
+<rect x="712" y="248" width="38" height="50" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="731.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W0</text>
+<rect x="754" y="248" width="38" height="50" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<text x="773.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#0e9f9b" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W1</text>
+<rect x="796" y="248" width="38" height="50" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<text x="815.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#0e9f9b" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W1</text>
+<rect x="838" y="248" width="38" height="50" rx="5" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<text x="857.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W2</text>
+<rect x="880" y="248" width="38" height="50" rx="5" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<text x="899.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W2</text>
+<rect x="922" y="248" width="38" height="50" rx="5" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.2"/>
+<text x="941.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#8e4ec6" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W3</text>
+<rect x="964" y="248" width="38" height="50" rx="5" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.2"/>
+<text x="983.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#8e4ec6" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W3</text>
+<rect x="1006" y="248" width="38" height="50" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="1025.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W0</text>
+<rect x="1048" y="248" width="38" height="50" rx="5" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="1067.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W0</text>
+<rect x="1090" y="248" width="38" height="50" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<text x="1109.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#0e9f9b" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W1</text>
+<rect x="1132" y="248" width="38" height="50" rx="5" fill="#dcf4f3" stroke="#0e9f9b" stroke-width="1.2"/>
+<text x="1151.0" y="279" font-size="13" font-weight="600" text-anchor="middle" fill="#0e9f9b" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">W1</text>
+<text x="670" y="348" font-size="16" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个周期都有就绪的 warp 可以发射。单个 warp 等待的时间没有变短，</text>
+<text x="670" y="376" font-size="16" font-weight="600" text-anchor="#2ea043" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">但运算单元在这段时间里一直在工作。</text>
+<rect x="574" y="400" width="26" height="18" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="608" y="414" font-size="13.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射指令</text>
+<rect x="764" y="400" width="26" height="18" rx="4" fill="#fdecec" stroke="#e5484d" stroke-width="1.2"/>
+<text x="798" y="414" font-size="13.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">等待数据返回</text>
+<rect x="954" y="400" width="26" height="18" rx="4" fill="#fff" stroke="#d5d9de" stroke-width="1.2"/>
+<text x="988" y="414" font-size="13.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">尚未开始或已就绪，等待被调度</text>
+</svg>

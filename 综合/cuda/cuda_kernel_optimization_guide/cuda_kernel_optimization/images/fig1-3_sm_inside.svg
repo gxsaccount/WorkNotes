@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="630" fill="#ffffff"/>
+<rect x="40" y="24" width="1120" height="390" rx="14" fill="#fff" stroke="#8f959e" stroke-width="2"/>
+<text x="64" y="58" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">SM（以 A100 为例：4 个子分区，每个子分区 1 个 Tensor Core）</text>
+<rect x="64" y="78" width="250" height="262" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="78" y="90" width="222" height="44" rx="6" fill="#fff" stroke="#f29600" stroke-width="1.5"/>
+<text x="189" y="118" font-size="13.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Warp Scheduler（每周期 1 条）</text>
+<text x="78" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">FP32 核心 × 16</text>
+<rect x="78.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="95.4" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="112.8" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="130.2" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="147.6" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="165.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="182.39999999999998" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="199.79999999999998" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="78.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="95.4" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="112.8" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="130.2" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="147.6" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="165.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="182.39999999999998" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="199.79999999999998" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<text x="78" y="232" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">INT32 核心 × 16</text>
+<rect x="78.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="95.4" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="112.8" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="130.2" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="147.6" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="165.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="182.39999999999998" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="199.79999999999998" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="78.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="95.4" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="112.8" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="130.2" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="147.6" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="165.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="182.39999999999998" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="199.79999999999998" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="78" y="290" width="138" height="38" rx="5" fill="#eef0f3" stroke="#8f959e" stroke-width="1.5"/>
+<text x="147" y="315" font-size="12.5" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">访存、特殊函数单元</text>
+<rect x="232" y="150" width="68" height="84" rx="8" fill="#fff1dc" stroke="#f29600" stroke-width="2"/>
+<text x="266" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Tensor</text>
+<text x="266" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Core</text>
+<rect x="232" y="248" width="68" height="80" rx="8" fill="#e4f5e6" stroke="#2ea043" stroke-width="1.5"/>
+<text x="266" y="282" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">寄存器堆</text>
+<text x="266" y="304" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">64 KB</text>
+<rect x="334" y="78" width="250" height="262" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="348" y="90" width="222" height="44" rx="6" fill="#fff" stroke="#f29600" stroke-width="1.5"/>
+<text x="459" y="118" font-size="13.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Warp Scheduler（每周期 1 条）</text>
+<text x="348" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">FP32 核心 × 16</text>
+<rect x="348.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="365.4" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="382.8" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="400.2" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="417.6" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="435.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="452.4" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="469.79999999999995" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="348.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="365.4" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="382.8" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="400.2" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="417.6" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="435.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="452.4" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="469.79999999999995" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<text x="348" y="232" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">INT32 核心 × 16</text>
+<rect x="348.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="365.4" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="382.8" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="400.2" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="417.6" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="435.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="452.4" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="469.79999999999995" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="348.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="365.4" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="382.8" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="400.2" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="417.6" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="435.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="452.4" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="469.79999999999995" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="348" y="290" width="138" height="38" rx="5" fill="#eef0f3" stroke="#8f959e" stroke-width="1.5"/>
+<text x="417" y="315" font-size="12.5" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">访存、特殊函数单元</text>
+<rect x="502" y="150" width="68" height="84" rx="8" fill="#fff1dc" stroke="#f29600" stroke-width="2"/>
+<text x="536" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Tensor</text>
+<text x="536" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Core</text>
+<rect x="502" y="248" width="68" height="80" rx="8" fill="#e4f5e6" stroke="#2ea043" stroke-width="1.5"/>
+<text x="536" y="282" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">寄存器堆</text>
+<text x="536" y="304" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">64 KB</text>
+<rect x="604" y="78" width="250" height="262" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="618" y="90" width="222" height="44" rx="6" fill="#fff" stroke="#f29600" stroke-width="1.5"/>
+<text x="729" y="118" font-size="13.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Warp Scheduler（每周期 1 条）</text>
+<text x="618" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">FP32 核心 × 16</text>
+<rect x="618.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="635.4" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="652.8" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="670.2" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="687.6" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="705.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="722.4" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="739.8" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="618.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="635.4" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="652.8" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="670.2" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="687.6" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="705.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="722.4" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="739.8" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<text x="618" y="232" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">INT32 核心 × 16</text>
+<rect x="618.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="635.4" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="652.8" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="670.2" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="687.6" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="705.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="722.4" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="739.8" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="618.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="635.4" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="652.8" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="670.2" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="687.6" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="705.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="722.4" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="739.8" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="618" y="290" width="138" height="38" rx="5" fill="#eef0f3" stroke="#8f959e" stroke-width="1.5"/>
+<text x="687" y="315" font-size="12.5" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">访存、特殊函数单元</text>
+<rect x="772" y="150" width="68" height="84" rx="8" fill="#fff1dc" stroke="#f29600" stroke-width="2"/>
+<text x="806" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Tensor</text>
+<text x="806" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Core</text>
+<rect x="772" y="248" width="68" height="80" rx="8" fill="#e4f5e6" stroke="#2ea043" stroke-width="1.5"/>
+<text x="806" y="282" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">寄存器堆</text>
+<text x="806" y="304" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">64 KB</text>
+<rect x="874" y="78" width="250" height="262" rx="10" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="888" y="90" width="222" height="44" rx="6" fill="#fff" stroke="#f29600" stroke-width="1.5"/>
+<text x="999" y="118" font-size="13.5" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Warp Scheduler（每周期 1 条）</text>
+<text x="888" y="164" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">FP32 核心 × 16</text>
+<rect x="888.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="905.4" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="922.8" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="940.2" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="957.6" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="975.0" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="992.4" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="1009.8" y="174" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="888.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="905.4" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="922.8" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="940.2" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="957.6" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="975.0" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="992.4" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<rect x="1009.8" y="191" width="14" height="14" rx="3" fill="#e1eaff" stroke="#3370ff" stroke-width="1.1"/>
+<text x="888" y="232" font-size="14" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">INT32 核心 × 16</text>
+<rect x="888.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="905.4" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="922.8" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="940.2" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="957.6" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="975.0" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="992.4" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="1009.8" y="242" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="888.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="905.4" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="922.8" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="940.2" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="957.6" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="975.0" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="992.4" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="1009.8" y="259" width="14" height="14" rx="3" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.1"/>
+<rect x="888" y="290" width="138" height="38" rx="5" fill="#eef0f3" stroke="#8f959e" stroke-width="1.5"/>
+<text x="957" y="315" font-size="12.5" font-weight="600" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">访存、特殊函数单元</text>
+<rect x="1042" y="150" width="68" height="84" rx="8" fill="#fff1dc" stroke="#f29600" stroke-width="2"/>
+<text x="1076" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Tensor</text>
+<text x="1076" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Core</text>
+<rect x="1042" y="248" width="68" height="80" rx="8" fill="#e4f5e6" stroke="#2ea043" stroke-width="1.5"/>
+<text x="1076" y="282" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">寄存器堆</text>
+<text x="1076" y="304" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">64 KB</text>
+<rect x="64" y="356" width="1060" height="44" rx="8" fill="#e4f5e6" stroke="#2ea043" stroke-width="1.5"/>
+<text x="594" y="384" font-size="16" font-weight="600" text-anchor="middle" fill="#2ea043" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">L1 Cache / Shared Memory：共用同一块 SRAM，4 个子分区都能访问</text>
+<line x1="600" y1="416" x2="600" y2="456" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<rect x="40" y="460" width="1120" height="50" rx="10" fill="#fff1dc" stroke="#f29600" stroke-width="1.5"/>
+<text x="600" y="492" font-size="17" font-weight="600" text-anchor="middle" fill="#b36b00" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">L2 Cache：全芯片共享，连接所有 SM</text>
+<line x1="600" y1="512" x2="600" y2="552" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<rect x="40" y="556" width="1120" height="44" rx="10" fill="#fdecec" stroke="#e5484d" stroke-width="1.5"/>
+<text x="600" y="585" font-size="17" font-weight="600" text-anchor="middle" fill="#e5484d" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">全局内存（HBM）：在芯片之外</text>
+</svg>

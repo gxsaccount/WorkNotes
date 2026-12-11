@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="640" fill="#ffffff"/>
+<rect x="40" y="20" width="400" height="140" rx="12" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="40" y="20" width="8" height="140" rx="4" fill="#3370ff" stroke="#3370ff" stroke-width="0" transform="translate(2 0)"/>
+<text x="72" y="62" font-size="22" font-weight="600" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Grid</text>
+<text x="72" y="96" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">一组 block；block 之间没有执行顺序保证</text>
+<line x1="456" y1="90" x2="574" y2="90" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<text x="515" y="78" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">启动时分发到</text>
+<rect x="590" y="20" width="570" height="140" rx="12" fill="#fff" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="616" y="37" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="654" y="37" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="692" y="37" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="730" y="37" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="768" y="37" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="806" y="37" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="616" y="75" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="654" y="75" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="692" y="75" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="730" y="75" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="768" y="75" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="806" y="75" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="616" y="113" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="654" y="113" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="692" y="113" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="730" y="113" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="768" y="113" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="806" y="113" width="30" height="30" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="860" y="72" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">GPU</text>
+<text x="860" y="104" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">全部 SM；block 被分发到</text>
+<text x="860" y="129" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">有空位的 SM 上</text>
+<rect x="40" y="176" width="400" height="140" rx="12" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="40" y="176" width="8" height="140" rx="4" fill="#0e9f9b" stroke="#0e9f9b" stroke-width="0" transform="translate(2 0)"/>
+<text x="72" y="218" font-size="22" font-weight="600" text-anchor="start" fill="#0e9f9b" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Block</text>
+<text x="72" y="252" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">若干个线程（最多 1024 个）</text>
+<text x="72" y="280" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">可用 shared memory 和 __syncthreads()</text>
+<line x1="456" y1="246" x2="574" y2="246" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<text x="515" y="234" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">整个驻留在</text>
+<rect x="590" y="176" width="570" height="140" rx="12" fill="#fff" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="616" y="193" width="220" height="106" rx="8" fill="#e1eaff" stroke="#3370ff" stroke-width="1.5"/>
+<rect x="627" y="204" width="94" height="39" rx="5" fill="#fff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="731" y="204" width="94" height="39" rx="5" fill="#fff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="627" y="249" width="94" height="39" rx="5" fill="#fff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="731" y="249" width="94" height="39" rx="5" fill="#fff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="860" y="228" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">单个 SM</text>
+<text x="860" y="260" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">一个 block 从头到尾</text>
+<text x="860" y="285" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">驻留在同一个 SM 上</text>
+<rect x="40" y="332" width="400" height="140" rx="12" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="40" y="332" width="8" height="140" rx="4" fill="#f29600" stroke="#f29600" stroke-width="0" transform="translate(2 0)"/>
+<text x="72" y="374" font-size="22" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Warp</text>
+<text x="72" y="408" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 个线程；硬件以 warp 为单位</text>
+<text x="72" y="436" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射指令、调度</text>
+<line x1="456" y1="402" x2="574" y2="402" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<text x="515" y="390" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">由它调度</text>
+<rect x="590" y="332" width="570" height="140" rx="12" fill="#fff" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="616" y="349" width="220" height="106" rx="8" fill="#fff1dc" stroke="#f29600" stroke-width="1.5"/>
+<rect x="626" y="359" width="200" height="34" rx="5" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<text x="726" y="382" font-size="14" font-weight="600" text-anchor="middle" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Warp Scheduler</text>
+<rect x="626.0" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="651.5" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="677.0" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="702.5" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="728.0" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="753.5" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="779.0" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="804.5" y="403" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="626.0" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="651.5" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="677.0" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="702.5" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="728.0" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="753.5" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="779.0" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<rect x="804.5" y="428" width="20" height="20" rx="4" fill="#fff" stroke="#f29600" stroke-width="1.2"/>
+<text x="860" y="384" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">子分区的 Warp Scheduler</text>
+<text x="860" y="416" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个 SM 有 4 个子分区；</text>
+<text x="860" y="441" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每周期挑一个就绪的 warp，</text>
+<text x="860" y="466" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">发射 1 条指令</text>
+<rect x="40" y="488" width="400" height="140" rx="12" fill="#f5f6f7" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="40" y="488" width="8" height="140" rx="4" fill="#8e4ec6" stroke="#8e4ec6" stroke-width="0" transform="translate(2 0)"/>
+<text x="72" y="530" font-size="22" font-weight="600" text-anchor="start" fill="#8e4ec6" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Thread</text>
+<text x="72" y="564" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">有私有的寄存器和程序计数器</text>
+<text x="72" y="592" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">同一 warp 的线程执行同一条指令</text>
+<line x1="456" y1="558" x2="574" y2="558" stroke="#8f959e" stroke-width="2.5" marker-end="url(#arrow)" stroke-linecap="round"/>
+<text x="515" y="546" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">执行在</text>
+<rect x="590" y="488" width="570" height="140" rx="12" fill="#fff" stroke="#d5d9de" stroke-width="1.5"/>
+<rect x="666" y="513" width="120" height="90" rx="10" fill="#f0e6fa" stroke="#8e4ec6" stroke-width="1.5"/>
+<text x="726" y="551" font-size="17" font-weight="600" text-anchor="middle" fill="#8e4ec6" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1 条指令</text>
+<text x="726" y="581" font-size="17" font-weight="600" text-anchor="middle" fill="#8e4ec6" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 个线程</text>
+<text x="860" y="540" font-size="20" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">运算核心</text>
+<text x="860" y="572" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">FP32 / INT32 / Tensor Core 等；</text>
+<text x="860" y="597" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 个线程各自处理自己的数据</text>
+</svg>

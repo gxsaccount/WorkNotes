@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="330" fill="#ffffff"/>
+<text x="40" y="46" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">STAGES = 4：4 个缓冲区轮流使用</text>
+<rect x="252" y="70" width="146" height="44" rx="4" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<text x="325.0" y="98" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">搬 0</text>
+<text x="325.0" y="134" font-size="13" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">写入缓冲区 0</text>
+<line x1="250" y1="58" x2="250" y2="236" stroke="#d5d9de" stroke-width="1" stroke-dasharray="3 5"/>
+<rect x="402" y="70" width="146" height="44" rx="4" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<text x="475.0" y="98" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">搬 1</text>
+<text x="475.0" y="134" font-size="13" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">写入缓冲区 1</text>
+<rect x="402" y="176" width="146" height="44" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="475.0" y="204" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">算 0</text>
+<line x1="475.0" y1="142" x2="475.0" y2="172" stroke="#f29600" stroke-width="2" marker-end="url(#arrow)" stroke-linecap="round"/>
+<line x1="400" y1="58" x2="400" y2="236" stroke="#d5d9de" stroke-width="1" stroke-dasharray="3 5"/>
+<rect x="552" y="70" width="146" height="44" rx="4" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<text x="625.0" y="98" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">搬 2</text>
+<text x="625.0" y="134" font-size="13" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">写入缓冲区 2</text>
+<rect x="552" y="176" width="146" height="44" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="625.0" y="204" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">算 1</text>
+<line x1="625.0" y1="142" x2="625.0" y2="172" stroke="#f29600" stroke-width="2" marker-end="url(#arrow)" stroke-linecap="round"/>
+<line x1="550" y1="58" x2="550" y2="236" stroke="#d5d9de" stroke-width="1" stroke-dasharray="3 5"/>
+<rect x="702" y="70" width="146" height="44" rx="4" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<text x="775.0" y="98" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">搬 3</text>
+<text x="775.0" y="134" font-size="13" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">写入缓冲区 3</text>
+<rect x="702" y="176" width="146" height="44" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="775.0" y="204" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">算 2</text>
+<line x1="775.0" y1="142" x2="775.0" y2="172" stroke="#f29600" stroke-width="2" marker-end="url(#arrow)" stroke-linecap="round"/>
+<line x1="700" y1="58" x2="700" y2="236" stroke="#d5d9de" stroke-width="1" stroke-dasharray="3 5"/>
+<rect x="852" y="70" width="146" height="44" rx="4" fill="#fff1dc" stroke="#f29600" stroke-width="1.2"/>
+<text x="925.0" y="98" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">搬 4</text>
+<text x="925.0" y="134" font-size="13" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">写入缓冲区 0</text>
+<rect x="852" y="176" width="146" height="44" rx="4" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="925.0" y="204" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">算 3</text>
+<line x1="925.0" y1="142" x2="925.0" y2="172" stroke="#f29600" stroke-width="2" marker-end="url(#arrow)" stroke-linecap="round"/>
+<line x1="850" y1="58" x2="850" y2="236" stroke="#d5d9de" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="40" y="98" font-size="15" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">搬运（cp.async）</text>
+<text x="40" y="204" font-size="15" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">计算（mma.sync）</text>
+<text x="40" y="262" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">算第 t 块时提前发出第 t + 3 块的搬运，它写进上一轮刚算完的缓冲区；每个分块只需要一次 __syncthreads()。</text>
+<text x="40" y="292" font-size="15" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">搬运比计算慢多少，就提前多少块开始搬，这是 STAGES 的选取依据。</text>
+</svg>

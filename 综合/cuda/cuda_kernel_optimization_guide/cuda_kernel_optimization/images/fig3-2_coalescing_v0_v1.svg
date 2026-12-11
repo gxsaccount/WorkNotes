@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="600" fill="#ffffff"/>
+<text x="40" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">v0：warp 内 threadIdx.x 对应行（row 各不相同，col 相同）</text>
+<rect x="40" y="88" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="88" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="88" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="88" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="88" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="88" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="88" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="88" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="106" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="106" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="106" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="106" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="106" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="106" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="106" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="106" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="124" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="124" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="124" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="124" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="124" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="124" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="124" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="124" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="142" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="142" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="142" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="142" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="142" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="142" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="142" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="142" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="160" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="160" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="160" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="160" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="160" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="160" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="160" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="160" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="178" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="178" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="178" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="178" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="178" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="178" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="178" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="178" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="196" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="196" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="196" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="196" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="196" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="196" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="196" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="196" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="214" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="214" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="214" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="214" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="214" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="214" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="214" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="214" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="88" width="144" height="144" fill="none" stroke="#1f2329" stroke-width="2"/>
+<text x="112" y="74" font-size="13" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">C 的一个 block，蓝色是一个 warp</text>
+<text x="82" y="156" font-size="12.5" font-weight="normal" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">row 各不</text>
+<text x="82" y="174" font-size="12.5" font-weight="normal" text-anchor="start" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">相同</text>
+<text x="216" y="107" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 A</text>
+<text x="216" y="126" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="Menlo,Monaco,monospace">A[row * K + k]</text>
+<rect x="330" y="88" width="640" height="30" rx="0" fill="#eef0f3" stroke="none" stroke-width="0"/>
+<rect x="330.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="350.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="370.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="390.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="410.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="430.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="450.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="470.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="490.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="510.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="530.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="550.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="570.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="590.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="610.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="630.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="650.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="670.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="690.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="710.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="730.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="750.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="770.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="790.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="810.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="830.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="850.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="870.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="890.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="910.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="930.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="950.0" y="88" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<line x1="330.0" y1="84" x2="330.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="410.0" y1="84" x2="410.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="490.0" y1="84" x2="490.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="570.0" y1="84" x2="570.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="650.0" y1="84" x2="650.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="730.0" y1="84" x2="730.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="810.0" y1="84" x2="810.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="890.0" y1="84" x2="890.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<line x1="970.0" y1="84" x2="970.0" y2="122" stroke="#646a73" stroke-width="1"/>
+<text x="330" y="140" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个小格是一个 32 字节的 sector，红色是实际用到的 4 字节</text>
+<text x="990" y="100" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">地址间隔 K × 4 字节</text>
+<text x="990" y="122" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 个 sector 各用 4 字节</text>
+<text x="990" y="144" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">利用率 1/8</text>
+<text x="216" y="171" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 B</text>
+<text x="216" y="190" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="Menlo,Monaco,monospace">B[k * N + col]</text>
+<rect x="330" y="152" width="80.0" height="30" rx="0" fill="#eef0f3" stroke="none" stroke-width="0"/>
+<rect x="330" y="152" width="10.0" height="30" rx="0" fill="#2ea043" stroke="none" stroke-width="0"/>
+<text x="330" y="204" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 个线程读同一个地址（4 字节）</text>
+<text x="990" y="164" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">广播，不浪费</text>
+<text x="216" y="235" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">写 C</text>
+<text x="216" y="254" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="Menlo,Monaco,monospace">C[row * N + col]</text>
+<rect x="330" y="216" width="640" height="30" rx="0" fill="#eef0f3" stroke="none" stroke-width="0"/>
+<rect x="330.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="350.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="370.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="390.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="410.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="430.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="450.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="470.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="490.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="510.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="530.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="550.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="570.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="590.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="610.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="630.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="650.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="670.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="690.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="710.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="730.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="750.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="770.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="790.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="810.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="830.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="850.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="870.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="890.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="910.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="930.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="950.0" y="216" width="2.5" height="30" rx="0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<line x1="330.0" y1="212" x2="330.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="410.0" y1="212" x2="410.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="490.0" y1="212" x2="490.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="570.0" y1="212" x2="570.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="650.0" y1="212" x2="650.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="730.0" y1="212" x2="730.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="810.0" y1="212" x2="810.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="890.0" y1="212" x2="890.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<line x1="970.0" y1="212" x2="970.0" y2="250" stroke="#646a73" stroke-width="1"/>
+<text x="330" y="268" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每个小格是一个 32 字节的 sector，红色是实际用到的 4 字节</text>
+<text x="990" y="228" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">与读 A 相同</text>
+<text x="990" y="250" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">利用率 1/8</text>
+<text x="40" y="326" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">v1：warp 内 threadIdx.x 对应列（col 连续，row 相同）</text>
+<rect x="40" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="380" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="398" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="416" width="18" height="18" fill="#e1eaff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="434" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="452" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="470" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="488" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="58" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="76" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="94" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="112" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="130" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="148" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="166" y="506" width="18" height="18" fill="#fff" stroke="#d5d9de" stroke-width="1"/>
+<rect x="40" y="380" width="144" height="144" fill="none" stroke="#1f2329" stroke-width="2"/>
+<text x="112" y="366" font-size="13" font-weight="middle" text-anchor="#646a73" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">C 的一个 block，蓝色是一个 warp</text>
+<text x="112" y="410" font-size="12.5" font-weight="middle" text-anchor="#3370ff" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">col 连续</text>
+<text x="216" y="399" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 A</text>
+<text x="216" y="418" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="Menlo,Monaco,monospace">A[row * K + k]</text>
+<rect x="330" y="380" width="80.0" height="30" rx="0" fill="#eef0f3" stroke="none" stroke-width="0"/>
+<rect x="330" y="380" width="10.0" height="30" rx="0" fill="#2ea043" stroke="none" stroke-width="0"/>
+<text x="330" y="432" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">32 个线程读同一个地址（4 字节）</text>
+<text x="990" y="392" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">广播，不浪费</text>
+<text x="216" y="463" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">读 B</text>
+<text x="216" y="482" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="Menlo,Monaco,monospace">B[k * N + col]</text>
+<rect x="330.0" y="444" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="490.0" y="444" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="650.0" y="444" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="810.0" y="444" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="330" y="496" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4 个 sector 共 128 字节，全部用满</text>
+<text x="990" y="456" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4 个 sector 全部用满</text>
+<text x="216" y="527" font-size="17" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">写 C</text>
+<text x="216" y="546" font-size="12.5" font-weight="normal" text-anchor="start" fill="#646a73" font-family="Menlo,Monaco,monospace">C[row * N + col]</text>
+<rect x="330.0" y="508" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="490.0" y="508" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="650.0" y="508" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<rect x="810.0" y="508" width="160.0" height="30" rx="0" fill="#e1eaff" stroke="#3370ff" stroke-width="1.2"/>
+<text x="330" y="560" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">4 个 sector 共 128 字节，全部用满</text>
+<text x="990" y="520" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">连续的 128 字节</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8f959e"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e5484d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="720" fill="#ffffff"/>
+<line x1="120.0" y1="60" x2="120.0" y2="620" stroke="#d5d9de" stroke-width="1"/>
+<line x1="320.0" y1="60" x2="320.0" y2="620" stroke="#d5d9de" stroke-width="1"/>
+<line x1="520.0" y1="60" x2="520.0" y2="620" stroke="#d5d9de" stroke-width="1"/>
+<line x1="720.0" y1="60" x2="720.0" y2="620" stroke="#d5d9de" stroke-width="1"/>
+<line x1="120" y1="620.0" x2="720" y2="620.0" stroke="#d5d9de" stroke-width="1"/>
+<line x1="120" y1="433.33333333333337" x2="720" y2="433.33333333333337" stroke="#d5d9de" stroke-width="1"/>
+<line x1="120" y1="246.66666666666669" x2="720" y2="246.66666666666669" stroke="#d5d9de" stroke-width="1"/>
+<line x1="120" y1="60.0" x2="720" y2="60.0" stroke="#d5d9de" stroke-width="1"/>
+<rect x="120" y="60" width="600" height="560" fill="none" stroke="#1f2329" stroke-width="1.5"/>
+<line x1="187.4" y1="620.0" x2="320.0" y2="496.3" stroke="#f29600" stroke-width="3" stroke-linecap="round"/>
+<line x1="320.0" y1="496.3" x2="320.0" y2="460.0" stroke="#646a73" stroke-width="2" stroke-linecap="round"/>
+<line x1="320.0" y1="460.0" x2="459.8" y2="329.5" stroke="#0e9f9b" stroke-width="3" stroke-linecap="round"/>
+<line x1="459.8" y1="329.5" x2="459.8" y2="232.2" stroke="#646a73" stroke-width="2" stroke-linecap="round"/>
+<line x1="459.8" y1="232.2" x2="565.6" y2="133.5" stroke="#3370ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="565.6" y1="133.5" x2="720" y2="133.5" stroke="#8e4ec6" stroke-width="3"/>
+<line x1="426.4" y1="360.7" x2="720" y2="360.7" stroke="#3370ff" stroke-width="3"/>
+<text x="305.63025007672877" y="542.6969713478261" font-size="15" font-weight="600" text-anchor="start" fill="#f29600" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">显存段　0.46 TB/s</text>
+<text x="334.0" y="500.2852047527728" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">数据装得进 L2</text>
+<text x="473.79400086720375" y="299.6793758548375" font-size="13" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">数据装得进 shared memory</text>
+<text x="382.60760973725894" y="438.33333333333337" font-size="15" font-weight="600" text-anchor="start" fill="#0e9f9b" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">L2 段　0.72 TB/s</text>
+<text x="447.79400086720375" y="301.25356712838527" font-size="14" font-weight="600" text-anchor="end" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">脊点 3.4</text>
+<text x="577.5966928324935" y="163.47547851268712" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">脊点 17</text>
+<text x="445.79400086720375" y="208.5642699042274" font-size="15" font-weight="600" text-anchor="end" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">shared memory 段</text>
+<text x="445.79400086720375" y="230.5642699042274" font-size="15" font-weight="600" text-anchor="end" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2.39 TB/s</text>
+<line x1="449.8" y1="218.6" x2="481.8" y2="203.6" stroke="#3370ff" stroke-width="1"/>
+<text x="710" y="590" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">斜线的高度来自本机实测带宽</text>
+<text x="710" y="612" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">台阶的横向位置是示意，随问题规模移动</text>
+<text x="710" y="121.47547851268712" font-size="15" font-weight="600" text-anchor="end" fill="#8e4ec6" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">Tensor Core 算力线　40.4</text>
+<text x="710" y="392.6889975852873" font-size="15" font-weight="600" text-anchor="end" fill="#3370ff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">FP32 算力线　2.45</text>
+<polyline points="223.7,575.2 320.0,485.3 320.0,449.0 418.4,349.7" fill="none" stroke="#f29600" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="223.7" cy="575.2" r="5.5" fill="#f29600"/>
+<polygon points="418.4,349.7 413.8,363.5 404.6,354.3" fill="#f29600"/>
+<circle cx="355.2" cy="400.1" r="10" fill="#1f2329" stroke="#fff" stroke-width="1.5"/>
+<text x="355.21825181113627" y="400.0942323091027" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<circle cx="549.2" cy="451.4" r="5.5" fill="#1f2329"/>
+<line x1="549.2" y1="442.4" x2="549.2" y2="374.7" stroke="#1f2329" stroke-width="3.5"/>
+<polygon points="549.2,369.7 555.7,382.7 542.7,382.7" fill="#1f2329"/>
+<circle cx="571.2" cy="433.3" r="10" fill="#1f2329" stroke="#fff" stroke-width="1.5"/>
+<text x="571.2256071356476" y="433.33333333333337" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<line x1="659.8" y1="344.7" x2="659.8" y2="151.5" stroke="#8e4ec6" stroke-width="3.5"/>
+<polygon points="659.8,144.5 666.3,157.5 653.3,157.5" fill="#8e4ec6"/>
+<circle cx="637.8" cy="248.3" r="10" fill="#8e4ec6" stroke="#fff" stroke-width="1.5"/>
+<text x="637.7940008672037" y="248.3044658707343" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="120.0" y="644" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0.1</text>
+<text x="320.0" y="644" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="520.0" y="644" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">10</text>
+<text x="720.0" y="644" font-size="14" font-weight="normal" text-anchor="middle" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">100</text>
+<text x="110" y="625.0" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">0.1</text>
+<text x="110" y="438.33333333333337" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="110" y="251.66666666666669" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">10</text>
+<text x="110" y="65.0" font-size="14" font-weight="normal" text-anchor="end" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">100</text>
+<text x="420.0" y="686" font-size="15" font-weight="normal" text-anchor="middle" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">算术强度 I（FLOP / Byte，对数坐标）= 运算次数 ÷ 显存搬运的字节数</text>
+<text x="36" y="340.0" transform="rotate(-90 36 340.0)" text-anchor="middle" font-size="15" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">性能 P（TFLOPS，对数坐标）</text>
+<line x1="738" y1="60" x2="738" y2="620" stroke="#646a73" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="770" y="72" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">怎么读</text>
+<circle cx="779.0" cy="107.0" r="10" fill="#1f2329" stroke="#fff" stroke-width="1.5"/>
+<text x="779" y="107" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="798" y="112" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">每一段斜线对应一层存储，用的是这一层的</text>
+<text x="798" y="135" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">实测带宽。数据从哪一层取到，</text>
+<text x="798" y="158" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">就受哪一层的带宽限制。</text>
+<circle cx="779.0" cy="198.0" r="10" fill="#1f2329" stroke="#fff" stroke-width="1.5"/>
+<text x="779" y="198" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<text x="798" y="203" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">上限是阶梯和算力线中较低的一条。</text>
+<text x="798" y="226" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">台阶的位置取决于问题的数据量</text>
+<text x="798" y="249" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">能否装进这一层。</text>
+<text x="770" y="302" font-size="19" font-weight="600" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">贴到屋顶之后的三种做法</text>
+<circle cx="779.0" cy="341.0" r="10" fill="#1f2329" stroke="#fff" stroke-width="1.5"/>
+<text x="779" y="341" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">1</text>
+<text x="798" y="346" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">向上：点在屋顶下方时，</text>
+<text x="798" y="369" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">减少停顿、提高并行度，把点顶到屋顶。</text>
+<text x="798" y="392" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">原因要用 ncu 找（2.3 节）。</text>
+<circle cx="779.0" cy="432.0" r="10" fill="#f29600" stroke="#fff" stroke-width="1.5"/>
+<text x="779" y="432" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">2</text>
+<text x="798" y="437" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">向右：贴着某一层的斜线段时，</text>
+<text x="798" y="460" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">减少这一层的搬运量。</text>
+<text x="798" y="483" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">是哪一层，由多级 roofline 判断。</text>
+<circle cx="779.0" cy="523.0" r="10" fill="#8e4ec6" stroke="#fff" stroke-width="1.5"/>
+<text x="779" y="523" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">3</text>
+<text x="798" y="528" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">抬高算力线：贴着算力线时，</text>
+<text x="798" y="551" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">换更强的计算单元（Tensor Core），</text>
+<text x="798" y="574" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2329" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">或者减少运算次数。</text>
+<text x="770" y="623" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">三种都做到之后，点贴着最高的算力线，</text>
+<text x="770" y="645" font-size="14" font-weight="normal" text-anchor="start" fill="#646a73" font-family="'PingFang SC','Helvetica Neue',Arial,sans-serif">在这台机器上就没有优化空间了。</text>
+</svg>
