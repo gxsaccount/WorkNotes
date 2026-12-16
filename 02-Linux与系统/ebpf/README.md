@@ -12,6 +12,7 @@
 | [环境准备.md](环境准备.md) | macOS 到 Linux 实验环境、工具和能力检查 |
 | [虚拟机环境.md](虚拟机环境.md) | 本机 UTM 配置、SSH 连接和实际安装验证记录 |
 | [01-第一周/README.md](01-第一周/README.md) | 第一周完整笔记：讲解、命令、实际输出、验证和复盘 |
+| [02-第二周/README.md](02-第二周/README.md) | 第二周进行中：加载流程、Verifier、JIT 与 Map |
 | [学习记录.md](学习记录.md) | 进度清单、问题和实验记录模板 |
 
 ## 按周组织
@@ -26,7 +27,7 @@ ebpf/
   虚拟机环境.md
   01-第一周/
     README.md
-  02-第二周/           # 开始该周时再创建
+  02-第二周/
     README.md
   ...
 ```
@@ -58,7 +59,7 @@ Linux / C / TCP 基础
 2. 按对应周的 README 学习，直接在该笔记保留命令、输出和结论。
 3. 按「学习计划」推进，每周用「学习记录」验收。
 
-macOS 可以编辑代码和记录笔记，但这里的 Linux eBPF 实验不能直接在 macOS 内核上运行。已在本机 UTM 的 Ubuntu 虚拟机安装工具并完成第一周受控实验和核心复盘，详见「虚拟机环境」和「01-第一周」；其余周实验尚未完成。
+macOS 可以编辑代码和记录笔记，但这里的 Linux eBPF 实验不能直接在 macOS 内核上运行。已在本机 UTM 的 Ubuntu 虚拟机完成第一周实验；第二周开始学习加载机制与 Map，新实验尚未验收。
 
 ## 推荐资料
 
@@ -72,4 +73,4 @@ macOS 可以编辑代码和记录笔记，但这里的 Linux eBPF 实验不能�
 - [XDP Tutorial](https://github.com/xdp-project/xdp-tutorial)：隔离网络实验。
 - 《Learning eBPF》（Liz Rice）：建立全景；《BPF Performance Tools》（Brendan Gregg）：深入性能分析。书中命令需结合当前工具和内核版本核对。
 
-更新时间：2026-12-01（改为按周目录，每周一份完整笔记）
+更新时间：2026-12-02（新增第二周入口）
