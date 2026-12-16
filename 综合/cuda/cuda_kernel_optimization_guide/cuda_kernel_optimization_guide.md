@@ -86,43 +86,71 @@ SIMT（Single Instruction, Multiple Threads）的含义：一条指令作用于�
 - **每个子分区每周期发射 1 条 warp 指令。** A100 每个子分区有 16 个 FP32 核心和 16 个 INT32 核心，每个 SM 每周期最多做 64 次 FP32 乘加；消费级 Ampere（包括 Orin）每个子分区有 32 个 FP32 核心，每周期 128 次。指令里如果有大量非乘加指令（地址计算、类型转换、访存），峰值就达不到。
 - **Tensor Core 的数量随架构变化**，A100 是每个子分区 1 个、每个 SM 共 4 个；各代的数量见 1.4 节的表。
 
-**图 1-4　用多个 warp 轮流执行来隐藏延迟**
+**图 1-4　L1 与 shared memory 共用一块 SRAM，分界由 carveout 决定**
 
-![](cuda_kernel_optimization/images/fig1-4_latency_hiding.png)
+![](cuda_kernel_optimization/images/fig1-4_l1_smem_carveout.png)
+
+- **分界线由 carveout 决定，按 kernel 设置。** 启动前用 `cudaFuncSetAttribute` 设置 `cudaFuncAttributePreferredSharedMemoryCarveout`，取值是占 shared memory 最大容量的百分比，驱动向上取到不低于它的档位。它只是提示，驱动为了满足 kernel 的需要可以改选别的档位。容量和档位出自 CUDA C++ Programming Guide 中 compute capability 8.x 的说明。
+
+**图 1-5　用多个 warp 轮流执行来隐藏延迟**
+
+![](cuda_kernel_optimization/images/fig1-5_latency_hiding.png)
 
 一个 warp 在一个周期内最多发射一条指令，指令之间有依赖时只能停下来等。硬件的对策不是让单个 warp 跑得快，而是让很多 warp 轮流执行，这叫**用并行度隐藏延迟**，是理解 occupancy 的基础。
 
-**图 1-5　寄存器用量决定能驻留多少个 warp**
+![](cuda_kernel_optimization/images/fig1-6_occupancy_definition.png)
 
-![](cuda_kernel_optimization/images/fig1-5_registers.png)
+**图 1-6　寄存器用量决定能驻留多少个 warp**
+
+![](cuda_kernel_optimization/images/fig1-6_registers.png)
 
 每个 SM 的寄存器总数固定，每个线程用得越多，能同时驻留的 warp 越少。编译器用 `-maxrregcount` 或 `__launch_bounds__` 控制寄存器用量。寄存器不够用时会溢出到 local memory（实际落在 L1 和显存），性能大幅下降。
 
 ### 1.3 内存层次
 
-**图 1-6　内存层次：容量、访问范围和延迟**
+**图 1-7　内存层次：容量、访问范围和延迟**
 
-![](cuda_kernel_optimization/images/fig1-6_memory_hierarchy.png)
+![](cuda_kernel_optimization/images/fig1-7_memory_hierarchy.png)
 
-**图 1-7　全局内存的合并访问与非合并访问**
+#### 1.3.1 全局内存：合并访问
 
-![](cuda_kernel_optimization/images/fig1-7_coalescing.png)
+**图 1-8　全局内存的合并访问与非合并访问**
+
+![](cuda_kernel_optimization/images/fig1-8_coalescing.png)
 
 - **全局内存按 32 字节的 sector 传输，L1 和 L2 按 128 字节的 cache line 管理。** 一个 warp 的 32 个线程访问连续的 128 个字节，只需 4 次 sector 传输；地址间隔很大时，每个线程各触发一次 sector 传输，每次只用其中 4 字节。
 
-**图 1-8　shared memory 的 bank 冲突与填充**
+**合并前后的关键代码（GEMM，每个线程计算 C 的一个元素）。** 两版的内积循环相同，区别只在 `threadIdx.x`（同一个 warp 内连续的编号）对应行还是列。
 
-![](cuda_kernel_optimization/images/fig1-8_bank_conflict.png)
+```cpp
+const int row = blockIdx.x * blockDim.x + threadIdx.x;   // 合并前：x 维度对应行
+const int col = blockIdx.x * blockDim.x + threadIdx.x;   // 合并后：x 维度对应列
+```
+
+**图 1-9　sector 传输次数怎么降下来：四种地址模式与 GEMM 合并前后**
+
+![](cuda_kernel_optimization/images/fig1-9_sector_transactions.png)
+
+图中“32 次”要求相邻线程的地址间隔不小于 32 字节，即 K、N ≥ 8。4096³ 时实测耗时从 3628 ms 降到 315.7 ms（7.1 节，A100 MIG 切片），完整代码、逐条分析和示意图见 3.3 节。
+
+#### 1.3.2 shared memory：bank 冲突
+
+**图 1-10　shared memory 的 bank 冲突与填充**
+
+![](cuda_kernel_optimization/images/fig1-10_bank_conflict.png)
 
 - **Shared memory 分成 32 个 bank，每个 bank 宽 4 字节，每周期每个 bank 只能响应一次访问。** 地址按字（4 字节）编号对 32 取模得到 bank 号。同一个 warp 内多个线程访问的不同字落在同一个 bank 上，就只能排队，称为 **bank 冲突**；访问同一个字不算冲突，硬件会做广播。
-- **两种内存怕的情况相反**：全局内存怕地址不连续，shared memory 怕地址间隔恰好是 32 的倍数。把数组声明成 `float tile[32][33]` 多出一列，叫**填充（padding）**。
+- **两种内存怕的情况相反**：全局内存怕地址不连续，shared memory 怕地址间隔恰好是 32 的倍数。把数组声明成 `float tile[32][33]` 多出一列，叫**填充（padding）**。128 位读取的冲突判定和实测见 3.7 节，swizzle 见 3.10 节。
+
+#### 1.3.3 L2 命中率
+
 - **L2 命中率经常是隐藏的变量。** 多个 block 读同一块数据时，第一个 block 从显存取，后面的 block 从 L2 取。分块大小和 grid 内 block 的遍历顺序都会影响 L2 命中率。
 
 ### 1.4 指令吞吐：Tensor Core
 
 **图 1-9　Tensor Core 与 CUDA Core 的吞吐对比**
 
-![](cuda_kernel_optimization/images/fig1-9_tensor_core.png)
+![](cuda_kernel_optimization/images/fig1-11_tensor_core.png)
 
 FMA 是普通核心能做的最"划算"的运算（一次做乘法和加法）。Tensor Core 用专用指令一次完成一个小矩阵块的乘加，一条 `mma.m16n8k16` 指令完成的乘加次数是一条 FMA 指令的 64 倍。各代的情况如下（Tensor Core 数量按公开规格，用总数除以 SM 数计算）：
 
