@@ -1,6 +1,6 @@
 # CUDA Kernel 优化指南配套源码
 
-配套文档：[cuda_kernel_optimization_guide.md](../cuda_kernel_optimization_guide.md)
+配套文档：[cuda_kernel_optimization_guide.md](../../cuda_kernel_optimization_guide.md)
 
 | 文件 | 内容 | 文档中的位置 |
 |---|---|---|
