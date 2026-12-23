@@ -4,7 +4,7 @@
 
 ## 概念
 
-实验代码在独立仓库 `~/workspace/llm-training-lab`，在本机编辑，同步到 A100 机器 `10.10.16.112` 上运行。模型只用 PyTorch 的基础算子（矩阵乘、softmax 等）拼成，没有用 `nn.Transformer` 这类现成结构。
+实验代码在本专题目录下的 [llm-training-lab](../llm-training-lab/README.md)，在本机编辑，同步到 A100 机器 `10.10.16.112` 上运行。模型只用 PyTorch 的基础算子（矩阵乘、softmax 等）拼成，没有用 `nn.Transformer` 这类现成结构。
 
 模型由五个组件组成，每个组件对应代码里的一个类：
 

@@ -35,7 +35,7 @@
 ## 命令
 
 ```bash
-cd ~/workspace/llm-training-lab
+cd 03-GPU与AI/大模型训练加速/llm-training-lab   # 从 WorkNotes 仓库的根目录进入
 bash scripts/run_week12.sh         # 输出在 out/week12/parallel.md
 uv run pytest -q tests/test_parallel.py
 ```
