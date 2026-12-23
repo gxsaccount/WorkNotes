@@ -11,20 +11,20 @@
 | [学习计划.md](学习计划.md) | 总纲：目标、各阶段内容、动手项目、验收标准、阅读顺序 |
 | [16周课程.md](16周课程.md) | 第一阶段的逐周主线：第 1～16 周的知识点、实验和验收标准 |
 | [学习记录.md](学习记录.md) | 进度清单、各阶段复盘和待解决问题 |
-| [00-第零周/README.md](00-第零周/README.md) | 第 0 周笔记：模型各组件、训练步的数据流、命令、实际输出、显存占用分析和复盘 |
-| [01-第一周/README.md](01-第一周/README.md) | 第 1 周笔记：训练性能基准的预估与实测、TF32、梯度累积、GPU 时间线 |
-| [02-第二周/README.md](02-第二周/README.md) | 第 2 周笔记：算术强度、Roofline、各算子的瓶颈分类、优化假设和复盘 |
-| [03-第三周/README.md](03-第三周/README.md) | 第 3 周笔记：kernel 融合、在线 softmax、Triton 版 FlashAttention 前向、Amdahl 定律和复盘 |
-| [04-第四周/README.md](04-第四周/README.md) | 第 4 周笔记：步时间拆分、四类瓶颈的判别、GPU 忙碌比例、数据供给实验、诊断报告和优化优先级 |
-| [05-第五周/README.md](05-第五周/README.md) | 第 5 周笔记：显存组成、中间结果的估算公式、重计算与选择性重计算、显存与步时间的权衡 |
-| [06-第六周/README.md](06-第六周/README.md) | 第 6 周笔记：三种 AdamW、梯度裁剪、融合的 RMSNorm、torch.compile，训练步缩短 36% |
-| [07-第七周/README.md](07-第七周/README.md) | 第 7 周笔记：BF16 与 FP16 训练、低精度格式的舍入误差、FP8 缩放与延迟缩放 |
-| [08-第八周/README.md](08-第八周/README.md) | 第 8 周笔记：CUDA Graph 的捕获与回放、CPU 发射时间与 GPU 时间、适用条件 |
-| [09-第九周/README.md](09-第九周/README.md) | 第 9 周笔记：集合通信、Ring AllReduce、延迟-带宽模型（CPU 实测） |
-| [10-第十周/README.md](10-第十周/README.md) | 第 10 周笔记：DDP 梯度同步、分桶与通信重叠、梯度累积（CPU 实测加模型计算） |
-| [11-第十一周/README.md](11-第十一周/README.md) | 第 11 周笔记：ZeRO-1/2/3 与 FSDP 的显存账目和通信量（CPU 实测加推断） |
-| [12-第十二周/README.md](12-第十二周/README.md) | 第 12 周笔记：张量并行、序列并行、GPipe 与 1F1B 的气泡（CPU 实测加模拟） |
-| [13-第十三周/README.md](13-第十三周/README.md) | 第 13 周笔记：Ring Attention、Ulysses、零气泡流水线（CPU 实测加模拟） |
+| [00-第零周-手写Llama风格小模型/README.md](00-第零周-手写Llama风格小模型/README.md) | 第 0 周笔记：模型各组件、训练步的数据流、命令、实际输出、显存占用分析和复盘 |
+| [01-第一周-训练性能基准/README.md](01-第一周-训练性能基准/README.md) | 第 1 周笔记：训练性能基准的预估与实测、TF32、梯度累积、GPU 时间线 |
+| [02-第二周-Roofline与GPU瓶颈/README.md](02-第二周-Roofline与GPU瓶颈/README.md) | 第 2 周笔记：算术强度、Roofline、各算子的瓶颈分类、优化假设和复盘 |
+| [03-第三周-算子性能与kernel/README.md](03-第三周-算子性能与kernel/README.md) | 第 3 周笔记：kernel 融合、在线 softmax、Triton 版 FlashAttention 前向、Amdahl 定律和复盘 |
+| [04-第四周-端到端性能诊断/README.md](04-第四周-端到端性能诊断/README.md) | 第 4 周笔记：步时间拆分、四类瓶颈的判别、GPU 忙碌比例、数据供给实验、诊断报告和优化优先级 |
+| [05-第五周-显存与重计算/README.md](05-第五周-显存与重计算/README.md) | 第 5 周笔记：显存组成、中间结果的估算公式、重计算与选择性重计算、显存与步时间的权衡 |
+| [06-第六周-FusedOptimizer与算子融合/README.md](06-第六周-FusedOptimizer与算子融合/README.md) | 第 6 周笔记：三种 AdamW、梯度裁剪、融合的 RMSNorm、torch.compile，训练步缩短 36% |
+| [07-第七周-混合精度与FP8/README.md](07-第七周-混合精度与FP8/README.md) | 第 7 周笔记：BF16 与 FP16 训练、低精度格式的舍入误差、FP8 缩放与延迟缩放 |
+| [08-第八周-CUDAGraph/README.md](08-第八周-CUDAGraph/README.md) | 第 8 周笔记：CUDA Graph 的捕获与回放、CPU 发射时间与 GPU 时间、适用条件 |
+| [09-第九周-集合通信/README.md](09-第九周-集合通信/README.md) | 第 9 周笔记：集合通信、Ring AllReduce、延迟-带宽模型（CPU 实测） |
+| [10-第十周-DDP与分桶/README.md](10-第十周-DDP与分桶/README.md) | 第 10 周笔记：DDP 梯度同步、分桶与通信重叠、梯度累积（CPU 实测加模型计算） |
+| [11-第十一周-ZeRO与FSDP/README.md](11-第十一周-ZeRO与FSDP/README.md) | 第 11 周笔记：ZeRO-1/2/3 与 FSDP 的显存账目和通信量（CPU 实测加推断） |
+| [12-第十二周-张量并行与流水线并行/README.md](12-第十二周-张量并行与流水线并行/README.md) | 第 12 周笔记：张量并行、序列并行、GPipe 与 1F1B 的气泡（CPU 实测加模拟） |
+| [13-第十三周-长序列并行与新一代流水线/README.md](13-第十三周-长序列并行与新一代流水线/README.md) | 第 13 周笔记：Ring Attention、Ulysses、零气泡流水线（CPU 实测加模拟） |
 | [GEMM优化实战/README.md](GEMM优化实战/README.md) | 专题教程：手写 SGEMM，讲合并访问、共享内存带宽、手写 FP16 Tensor Core 版本、乒乓缓冲与预取，A100 实测数据和练习 |
 | [llm-training-lab/](llm-training-lab/README.md) | 实验代码：Llama 风格模型、训练循环、第 0～13 周的测量脚本和测试 |
 
