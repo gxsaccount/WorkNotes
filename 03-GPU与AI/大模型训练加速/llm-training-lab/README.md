@@ -2,7 +2,7 @@
 
 「大模型训练加速与基模 Infra」学习专题的实验代码、运行脚本和结果说明，与同专题的学习计划和笔记放在同一个目录（`03-GPU与AI/大模型训练加速/`）。语料和实验输出（`data/`、`out/`）不入库。
 
-当前进度：第 13 周。第 6～8 周在 A100 的 MIG 切片上实测；第 9～13 周是分布式训练，只在本机用 CPU 和 gloo 验证了数值和通信量，多卡加速比要到第 18 周才能实测。
+当前进度：第 17 周。第 6～8 周、第 14、15 周和第 17 周在 A100 的 MIG 切片上实测；第 9～13 周是分布式训练，只在本机用 CPU 和 gloo 验证了数值和通信量，多卡加速比要到第 18 周才能实测；第 16 周的扩展性、利用率和故障恢复是模型计算，不是实测。
 
 ## 结构
 
@@ -24,6 +24,9 @@ src/llm_training_lab/
   tensor_parallel.py   张量并行与序列并行（第 12 周）
   pipeline.py   GPipe、1F1B 和零气泡流水线的调度模拟器（第 12、13 周）
   context_parallel.py   Ring Attention 与 Ulysses（第 13 周）
+  moe.py   MoE 层、路由、负载均衡损失、专家并行的分发与收集（第 14 周）
+  overlap.py   分块通信的离散事件模拟器、双缓冲（第 15 周）
+  scaling.py   扩展性、MFU 与 HFU、checkpoint 代价、故障与恢复的模型（第 16 周）
 scripts/
   download_data.py   下载 Tiny Shakespeare 语料到 data/train.txt
   measure_memory.py  一次训练步的显存占用明细
@@ -56,6 +59,15 @@ scripts/
   run_week12.sh      第 12 周的全部测量
   context_bench.py   第 13 周：Ring Attention、Ulysses、零气泡流水线
   run_week13.sh      第 13 周的全部测量
+  moe_bench.py      第 14 周：MoE 层的耗时、显存和 kernel 数，负载不均，容量因子，专家并行
+  run_week14.sh     第 14 周的全部测量
+  overlap_bench.py  第 15 周：CUDA stream 的并发、分块通信的模拟、双缓冲
+  run_week15.sh     第 15 周的全部测量
+  scaling_bench.py  第 16 周：强扩展与弱扩展、MFU 与 HFU、checkpoint、故障恢复
+  run_week16.sh     第 16 周的全部计算
+  project_bench.py  第 17 周：基线与各项优化单独、组合使用的耗时、显存和数值
+  plot_project.py   用第 17 周的结果画各配置的一步耗时和损失曲线
+  run_week17.sh     第 17 周的全部测量
 tests/
   test_model.py      模型各组件与整体行为的测试，含重计算方式
   test_activation_memory.py   估算器的测试
@@ -66,6 +78,7 @@ tests/
   test_fused_ops.py   Triton RMSNorm 与 PyTorch 实现的对比（需要 GPU 和 Triton）
   test_quantization.py   低精度格式误差与缩放的测试
   test_collectives.py、test_ddp_bucket.py、test_zero.py、test_parallel.py、test_context_parallel.py   第 9～13 周的测试，在本机用 CPU 和 gloo 运行
+  test_moe.py、test_overlap.py、test_scaling.py、test_project.py   第 14～17 周的测试，在本机用 CPU 运行
 ```
 
 `data/` 和 `out/` 不入库：前者放语料，后者放训练日志和 checkpoint。
@@ -154,6 +167,21 @@ bash scripts/run_week10.sh   # 输出在 out/week10/
 bash scripts/run_week11.sh   # 输出在 out/week11/
 bash scripts/run_week12.sh   # 输出在 out/week12/
 bash scripts/run_week13.sh   # 输出在 out/week13/
+```
+
+第 14、15、17 周在 A100 机器上运行，结果分别写到 `out/week14/moe.json`、`out/week15/overlap.json`、`out/week17/project.json`，同目录各有一份文字表格：
+
+```bash
+bash scripts/run_week14.sh
+bash scripts/run_week15.sh
+bash scripts/run_week17.sh   # 约 4 分钟
+uv run --no-project --with matplotlib python scripts/plot_project.py out/week17/project.json <输出路径.png>
+```
+
+第 16 周在本机用 CPU 运行，只有本机写 checkpoint 的耗时是实测的，其余都是模型计算。结果写到 `out/week16/scaling.json` 和 `out/week16/scaling.md`：
+
+```bash
+bash scripts/run_week16.sh
 ```
 
 本机只运行测试：`uv run pytest -q`，其中 Triton 相关的测试在没有 Triton 的机器上会跳过。
