@@ -67,7 +67,8 @@ def make(variant, device, lr=LR):
     model = Llama(ModelConfig(recompute=recompute)).to(device)
     if compiled:
         model = torch.compile(model)
-    optimizer = torch.optim.AdamW(model.parameters(), lr=lr, betas=(0.9, 0.95), weight_decay=WEIGHT_DECAY, fused=fused and device.type == "cuda")
+    options = {"fused": True} if fused and device.type == "cuda" else {}
+    optimizer = torch.optim.AdamW(model.parameters(), lr=lr, betas=(0.9, 0.95), weight_decay=WEIGHT_DECAY, **options)
     return model, optimizer
 
 

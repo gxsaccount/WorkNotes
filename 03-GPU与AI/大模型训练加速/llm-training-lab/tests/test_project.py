@@ -66,6 +66,15 @@ def test_means_averages_fixed_windows():
     assert project_bench.means([1.0, 2.0, 3.0, 5.0], 2) == [1.5, 4.0]
 
 
+@pytest.mark.parametrize("variant", [variant for variant in project_bench.VARIANTS if not variant[1]], ids=[variant[0] for variant in project_bench.VARIANTS if not variant[1]])
+def test_make_leaves_the_adamw_implementation_to_pytorch_on_cpu(variant):
+    # Passing fused=False would select the single-tensor AdamW, about 450 kernels a step instead of 11.
+    _, optimizer = project_bench.make(variant, torch.device("cpu"))
+    group = optimizer.param_groups[0]
+    assert group["fused"] is None
+    assert group["foreach"] is None
+
+
 def inputs(cfg):
     torch.manual_seed(1)
     x = torch.randint(0, cfg.vocab_size, (2, cfg.max_seq_len))
